@@ -1,1 +1,60 @@
-init
+## Discord Commands:
+The following commands are used by the bot:
+
+### Data:
+These commands return some kind of (hopefully usefull) information.
+* `avatar <targetUser>`: Returns the avatar of the targeted user.
+  * You can either tag the target or provide their userID.
+  * Currently doesn't support gifs, will return their first frame as an image.
+* `convert <type> <number>`: Converts systems associated to the USA to other, more commonly used ones.
+  * Converts Fahrenheit to Celsius.
+  * Converts feet to meters.
+  * Converts lbs to kilos.
+* `info`: Returns information about the bot.
+* `ping`: Returns a placeholder message, then edits it with the ping.
+* `serverinfo`: Returns information about the server.
+* `starlimit <number>`: Returns the amount of ⭐ reactions a message needs to appear on #starboard.
+  * This command can be used to change the amount of ⭐ reactions required, but only by the owner. If you get permission errors, it's likely because you provided a number.
+* `sysbot`: Returns online checks about the various sysbots in the home server.
+  * Only works in the home server, as this is the only server that has these sysbots.
+* `userinfo <targetUser>`: Returns information about the target user.
+  * User can be specified by either tagging them or providing their userID.
+  * If no target is specified, will return information about the user instead.
+
+### Fun:
+* `gif <category> <target>`: Returns a gif of the specified category interacting with the target.
+  * Possible categories:   
+    > **Pokémon:**
+    > Squirtle, Jigglypuff, Slowpoke, Flareon, Snorlax, Mewtwo, Mew, Wooper, Espeon, Scizor, Heracross, Celebi, Torchic, Lotad, Turtwig, Chimchar, Piplup, Shinx, Pachirisu, Gible, Glaceon, Gliscor, Gallade, Azelf, Oshawott, Maractus, Reshiram, Lurantis, Dracovish
+
+    > **Not Pokémon:**
+    > Dango, Jojo, Stitch
+
+    > **Interactions/Emotions:**
+    > Hug
+  * Target only works for the following categories: `hug`
+* `say <message>`: Creates a quote of you saying things and returns it.
+  * If bot owner, you can use this command to have the bot say anything, disabled for other users to avoid abuse.
+* `shoot <target>`: Shoots the target.
+  * Target can be either a user or an object.
+
+
+
+### Moderation:
+These commands require admin permissions to use.
+* `mute <target> <time>`: Mutes the target for an amount of time.
+  * Time is in minutes
+  * Command is not functional yet
+* `purge <number>`: Bulk deletes a number of messages.
+  * Discord doesn't allow more than 100 messages to be deleted at once and doesn't allow messages older than 14 days to be bulk deleted.
+
+### Owner:
+These commands require ownership of the bot to use.
+* `channellist <targetServerID>`: Returns a list of channels in the provided server.
+* `dm <targetID> <message>`: Sends a DM to the target user.
+* `invitelist <targetServerID>`: Returns a list of invites in the provided server.
+* `kill`: Shuts down the bot.
+* `reload <commandName>`: Reloads the provided command.
+* `restart`: Restarts the bot.
+* `userlist <targetServerID>`: Returns a list of users in the provided server.
+  * Unreliable, doesn't work if servers are big enough to break the character limit on this command.
