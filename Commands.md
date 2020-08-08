@@ -56,5 +56,6 @@ These commands require ownership of the bot to use.
 * `kill`: Shuts down the bot.
 * `reload <commandName>`: Reloads the provided command.
 * `restart`: Restarts the bot.
+* `serverlist`: Returns a list of servers the bot is in.
 * `userlist <targetServerID>`: Returns a list of users in the provided server.
   * Unreliable, doesn't work if servers are big enough to break the character limit on this command.
