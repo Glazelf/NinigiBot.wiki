@@ -32,7 +32,7 @@ These commands return some kind of (hopefully usefull) information.
 
     > **Interactions/Emotions:**
     > Hug
-  * Target only works for the following gif categories sorted under `Interactions/Emotions`.
+  * Target only works for gif categories sorted under `Interactions/Emotions`.
 * `say <message>`: Creates a quote of you saying things and returns it.
   * If bot owner, you can use this command to have the bot say anything, disabled for other users to avoid abuse.
 * `shoot <target>`: Shoots the target.
