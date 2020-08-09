@@ -7,12 +7,7 @@ This config file requires the following fields:
   `"botName": "",`  
   `"botServerID": "",`  
   `"token": "",`  
-  `"lackPerms": "",`  
-  `"ownerAccount": "",`  
-  `"ownerID": "",`  
-  `"ownerName": "",`  
-  `"prefix": "",`  
-  `"sysbotID": ""`  
+  `"prefix": ""`  
 `}`  
 
 ### Fields
@@ -29,15 +24,5 @@ This config file requires the following fields:
   * The commands this limits are mostly useless outside of _my_ server, so don't worry about it too much, this bot was created for my own comfort first and foremost and global use is not often taken into account.
 * `token`: Bot login token.
   * You can request this by creating an application at the [Discord Developer Portal](https://discord.com/developers/applications).
-* `lackPerms`: String to return when a user lacks permissions to use a command.
-  * Example: `> You do not have the required permissions to do this.`
-  * Should convert this to a global variable in the future.
-* `ownerAccount`: Tag of the account that owns the bot.
-  * Example: `Glaze#6669`
-* `ownerID`: ID of the owner.
-  * Example: `232875725898645504`
-* `ownerName`: Name of the owner.
-  * Example: `Glaze`
 * `prefix`: Prefix of the bot.
   * Example: `?`
-* `SysbotID`: ID of another of my bots lol
