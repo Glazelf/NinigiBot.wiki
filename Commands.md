@@ -1,7 +1,7 @@
 ## Discord Commands:
 The following commands are used by the bot:
 
-### Data:
+### Info:
 These commands return some kind of (hopefully usefull) information.
 * `avatar <targetUser>`: Returns the avatar of the targeted user.
   * You can either tag the target or provide their userID.
