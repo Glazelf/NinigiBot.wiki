@@ -38,8 +38,6 @@ These commands return some kind of (hopefully usefull) information.
 * `shoot <target>`: Shoots the target.
   * Target can be either a user or an object.
 
-
-
 ### Moderation:
 These commands require admin permissions to use.
 * `mute <target> <time> <reason>`: Mutes the target for an amount of time.
