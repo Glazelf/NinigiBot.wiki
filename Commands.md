@@ -1,5 +1,5 @@
 ## Discord Commands:
-The following commands are used by the bot:
+The following commands can be used with this bot:
 
 ### Info:
 These commands return some kind of (hopefully usefull) information.
