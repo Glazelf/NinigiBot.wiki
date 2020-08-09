@@ -42,7 +42,7 @@ These commands return some kind of (hopefully usefull) information.
 
 ### Moderation:
 These commands require admin permissions to use.
-* `mute <target> <time>`: Mutes the target for an amount of time.
+* `mute <target> <time> <reason>`: Mutes the target for an amount of time.
   * Time is in minutes
   * Command is not functional yet
 * `purge <number>`: Bulk deletes a number of messages.
