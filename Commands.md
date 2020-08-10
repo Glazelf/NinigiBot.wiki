@@ -24,13 +24,11 @@ These commands return some kind of (hopefully usefull) information.
 ### Fun:
 * `gif <category> <target>`: Returns a gif of the specified category interacting with the target.
   * Possible categories:   
-    > **Pokémon:**
-    > Squirtle, Jigglypuff, Slowpoke, Flareon, Snorlax, Mewtwo, Mew, Wooper, Espeon, Scizor, Heracross, Celebi, Torchic, Lotad, Turtwig, Chimchar, Piplup, Shinx, Pachirisu, Gible, Glaceon, Gliscor, Gallade, Azelf, Oshawott, Maractus, Reshiram, Lurantis, Dracovish
-
-    > **Not Pokémon:**
-    > Dango, Jojo, Stitch
-
-    > **Interactions/Emotions:**
+    > **Pokémon:**  
+    > Squirtle, Jigglypuff, Slowpoke, Flareon, Snorlax, Mewtwo, Mew, Wooper, Espeon, Scizor, Heracross, Celebi, Torchic, Lotad, Turtwig, Chimchar, Piplup, Shinx, Pachirisu, Gible, Glaceon, Gliscor, Gallade, Azelf, Oshawott, Maractus, Reshiram, Lurantis, Dracovish  
+    > **Not Pokémon:**  
+    > Dango, Jojo, Stitch  
+    > **Interactions:**  
     > Hug
   * Target only works for gif categories sorted under `Interactions/Emotions`.
 * `say <message>`: Creates a quote of you saying things and returns it.
