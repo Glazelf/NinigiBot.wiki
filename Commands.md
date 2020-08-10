@@ -20,6 +20,7 @@ These commands return some kind of (hopefully usefull) information.
 * `userinfo <targetUser>`: Returns information about the target user.
   * User can be specified by either tagging them or providing their userID.
   * If no target is specified, will return information about the user instead.
+  * Displays the balance of the user. Read Shinx Store for more information.
 
 ### Fun:
 * `gif <category> <target>`: Returns a gif of the specified category interacting with the target.
@@ -37,12 +38,12 @@ These commands return some kind of (hopefully usefull) information.
   * Target can be either a user or an object.
 
 ### Shinx store:
-*`buy <item>`: buys the specified item from the store.
+* `buy <item>`: buys the specified item from the store.
   * No refunds accepted.
-*`shop`: displays the items the user can purchase.
-*`transfer <money> <toUser>`: transfer the specified amount of money from the author to the specified user.
+* `shop`: displays the items available to purchase.
+* `transfer <money> <toUser>`: transfer the specified amount of money from the author to the specified user.
   * Action not reversible.
-*`leaderboard`: displays the users who have the most amount of money at that moment.
+* `leaderboard`: displays the users who have the most amount of money at that moment.
 
 ### Moderation:
 These commands require admin permissions to use.
