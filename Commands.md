@@ -38,12 +38,12 @@ These commands return some kind of (hopefully usefull) information.
   * Target can be either a user or an object.
 
 ### Shinx store:
-* `buy <item>`: buys the specified item from the store.
+* `buy <item>`: Buys the specified item from the store.
   * No refunds accepted.
-* `shop`: displays the items available to purchase.
-* `transfer <money> <toUser>`: transfer the specified amount of money from the author to the specified user.
-  * Action not reversible.
-* `leaderboard`: displays the users who have the most amount of money at that moment.
+* `shop`: Displays the items available to buy from the store.
+* `transfer <number> <userTag>`: Transfer the specified amount of money from the author to the specified user.
+  * Action is not reversible.
+* `leaderboard`: Displays the top 10 users who have the most amount of money at that moment across all servers.
 
 ### Moderation:
 These commands require admin permissions to use.
@@ -55,6 +55,7 @@ These commands require admin permissions to use.
 
 ### Owner:
 These commands require ownership of the bot to use.
+* `addmoney <number> <targetTag>`: Adds money to the target.
 * `channellist <targetServerID>`: Returns a list of channels in the provided server.
 * `dm <targetID> <message>`: Sends a DM to the target user.
 * `invitelist <targetServerID>`: Returns a list of invites in the provided server.
