@@ -36,13 +36,13 @@ These commands return some kind of (hopefully usefull) information.
 * `shoot <target>`: Shoots the target.
   * Target can be either a user or an object.
 
-###Shinx store
+### Shinx store:
 *`buy <item>`: buys the specified item from the store.
   * No refunds accepted.
-*`shop`: displays the items the user can purchase
+*`shop`: displays the items the user can purchase.
 *`transfer <money> <toUser>`: transfer the specified amount of money from the author to the specified user.
   * Action not reversible.
-*`leaderboard`: displays the users who have the most amount of money at that moment
+*`leaderboard`: displays the users who have the most amount of money at that moment.
 
 ### Moderation:
 These commands require admin permissions to use.
