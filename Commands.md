@@ -40,10 +40,11 @@ These commands return some kind of (hopefully usefull) information.
 ### Shinx store:
 * `buy <item>`: Buys the specified item from the store.
   * No refunds accepted.
+* `leaderboard`: Displays the top 10 users who have the most amount of money at that moment across all servers.
 * `shop`: Displays the items available to buy from the store.
 * `transfer <number> <userTag>`: Transfer the specified amount of money from the author to the specified user.
   * Action is not reversible.
-* `leaderboard`: Displays the top 10 users who have the most amount of money at that moment across all servers.
+* `use <itemName>`: Uses an item from your inventory.
 
 ### Moderation:
 These commands require admin permissions to use.
