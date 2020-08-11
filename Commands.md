@@ -54,6 +54,8 @@ These commands return (or create) some kind of (hopefully usefull) information.
 
 ### Moderation:
 These commands require admin permissions to use.
+* `bioreset <userTag>`: Resets the target's biography.
+  * Requires administrator permissions on the user.
 * `mute <UserTag> <time>`: Mutes the target for an amount of time.
   * Time is in minutes.
   * Default time is 60 minutes if unspecified.
