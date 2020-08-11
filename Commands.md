@@ -47,10 +47,11 @@ These commands return some kind of (hopefully usefull) information.
 
 ### Moderation:
 These commands require admin permissions to use.
-* `mute <target> <time> <reason>`: Mutes the target for an amount of time.
-  * Time is in minutes
-  * Command is not functional yet
-* `purge <number>`: Bulk deletes a number of messages.
+* `mute <UserTag> <time>`: Mutes the target for an amount of time.
+  * Time is in minutes.
+  * Default time is 60 minutes if unspecified.
+* `purge <number> <UserTag>`: Bulk deletes a number of messages.
+  * Tagging a user is optional, doing this will delete the last `<number>` messages sent by that user.
   * Discord doesn't allow more than 100 messages to be deleted at once and doesn't allow messages older than 14 days to be bulk deleted.
 
 ### Owner:
