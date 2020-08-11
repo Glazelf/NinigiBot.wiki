@@ -2,19 +2,26 @@
 The following commands can be used with this bot:
 
 ### Info:
-These commands return some kind of (hopefully usefull) information.
+These commands return (or create) some kind of (hopefully usefull) information.
 * `avatar <targetUser>`: Returns the avatar of the targeted user.
   * You can either tag the target or provide their userID.
   * Currently doesn't support gifs, will return their first frame as an image.
+* `bio <text>`: Creates a biography that will be shown in `userinfo`.
 * `convert <type> <number>`: Converts systems associated to the USA to other, more commonly used ones.
   * Converts Fahrenheit to Celsius.
   * Converts feet to meters.
   * Converts lbs to kilos.
 * `info`: Returns information about the bot.
+* `leaderboard`: Displays the top 10 users who have the most amount of money at that moment across all servers.
 * `ping`: Returns a placeholder message, then edits it with the ping.
 * `serverinfo`: Returns information about the server.
 * `starlimit <number>`: Returns the amount of ⭐ reactions a message needs to appear on #starboard.
   * This command can be used to change the amount of ⭐ reactions required, but only by the owner. If you get permission errors, it's likely because you provided a number.
+* `switch <friencode>`: Adds your Nintendo Switch friend code to `userinfo`.
+  * Supported formats:
+    * `SW-1234-1234-1234`
+    * `1234-1234-1234`
+    * `1234 1234 1234`
 * `sysbot`: Returns online checks about the various sysbots in the home server.
   * Only works in the home server, as this is the only server that has these sysbots.
 * `userinfo <targetUser>`: Returns information about the target user.
@@ -40,7 +47,6 @@ These commands return some kind of (hopefully usefull) information.
 ### Shinx store:
 * `buy <item>`: Buys the specified item from the store.
   * No refunds accepted.
-* `leaderboard`: Displays the top 10 users who have the most amount of money at that moment across all servers.
 * `shop`: Displays the items available to buy from the store.
 * `transfer <number> <userTag>`: Transfer the specified amount of money from the author to the specified user.
   * Action is not reversible.
