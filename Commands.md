@@ -22,6 +22,7 @@ These commands return (or create) some kind of (hopefully usefull) information.
     * `SW-1234-1234-1234`
     * `1234-1234-1234`
     * `1234 1234 1234`
+    * `123412341234`
 * `sysbot`: Returns online checks about the various sysbots in the home server.
   * Only works in the home server, as this is the only server that has these sysbots.
 * `userinfo <targetUser>`: Returns information about the target user.
