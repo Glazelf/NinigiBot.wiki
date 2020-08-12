@@ -10,7 +10,13 @@ This config file requires the following fields:
   `"prefix": ""`  
 `}`  
 
-### Fields
+You will also need to create an empty database with the correct fields. Luckily, this can be done by running the following command in the root folder of the repository:  
+* `node storeInit.js`
+
+After filling in the config.json fields and creating a database, you can start the bot by running the following command in the root folder of the repository:  
+* `node bot.js`
+
+### Fields config.json
 * `botAccount`: The tag of the bot.
   * Example: `Ninigi#2721`
 * `botChannelID`: The ID of the channel your bot will be most used in, limits a few commands to that channel.
