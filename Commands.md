@@ -6,7 +6,6 @@ These commands return (or create) some kind of (hopefully usefull) information.
 * `avatar <targetUser>`: Returns the avatar of the targeted user.
   * You can either tag the target or provide their userID.
   * Currently doesn't support gifs, will return their first frame as an image.
-* `bio <text>`: Creates a biography that will be shown in `userinfo`.
 * `convert <type> <number>`: Converts systems associated to the USA to other, more commonly used ones.
   * Converts Fahrenheit to Celsius.
   * Converts feet to meters.
@@ -15,20 +14,25 @@ These commands return (or create) some kind of (hopefully usefull) information.
 * `leaderboard`: Displays the top 10 users who have the most amount of money at that moment across all servers.
 * `ping`: Returns a placeholder message, then edits it with the ping.
 * `serverinfo`: Returns information about the server.
-* `starlimit <number>`: Returns the amount of ⭐ reactions a message needs to appear on #starboard.
-  * This command can be used to change the amount of ⭐ reactions required, but only by the owner. If you get permission errors, it's likely because you provided a number.
-* `switch <friencode>`: Adds your Nintendo Switch friend code to `userinfo`.
-  * Supported formats:
-    * `SW-1234-1234-1234`
-    * `1234-1234-1234`
-    * `1234 1234 1234`
-    * `123412341234`
+* `starlimit`: Returns the amount of ⭐ reactions a message needs to appear on #starboard.
 * `sysbot`: Returns online checks about the various sysbots in the home server.
   * Only works in the home server, as this is the only server that has these sysbots.
 * `userinfo <targetUser>`: Returns information about the target user.
   * User can be specified by either tagging them or providing their userID.
   * If no target is specified, will return information about the user instead.
   * Displays the balance of the user. Read Shinx Store for more information.
+
+### Automation:
+* `bio <text>`: Creates a biography that will be shown in `userinfo`.
+* `role <roleName>`: Adds the specified role to the user.
+  * `role help`: Returns a list of selfassignable roles.
+  * If the user already has the specified role, it will be removed instead.
+* `switch <friencode>`: Adds your Nintendo Switch friend code to `userinfo`.
+  * Supported formats:
+    * `SW-1234-1234-1234`
+    * `1234-1234-1234`
+    * `1234 1234 1234`
+    * `123412341234`
 
 ### Fun:
 * `gif <category> <target>`: Returns a gif of the specified category interacting with the target.
@@ -55,6 +59,7 @@ These commands return (or create) some kind of (hopefully usefull) information.
 
 ### Moderation:
 These commands require admin permissions to use.
+* `addrole <roleName`: Makes a role selfassignable using `role`.
 * `bioreset <userTag>`: Resets the target's biography.
   * Requires administrator permissions on the user.
 * `mute <UserTag> <time>`: Mutes the target for an amount of time.
@@ -63,6 +68,8 @@ These commands require admin permissions to use.
 * `purge <number> <UserTag>`: Bulk deletes a number of messages.
   * Tagging a user is optional, doing this will delete the last `<number>` messages sent by that user.
   * Discord doesn't allow more than 100 messages to be deleted at once and doesn't allow messages older than 14 days to be bulk deleted.
+* `role <roleName> <targetTag>`: Applies the specified role to the target.
+  * If used on a target that already has the specified role, it will be removed instead.
 
 ### Owner:
 These commands require ownership of the bot to use.
@@ -74,5 +81,6 @@ These commands require ownership of the bot to use.
 * `reload <commandName>`: Reloads the provided command.
 * `restart`: Restarts the bot.
 * `serverlist`: Returns a list of servers the bot is in.
+* `starlimit <number>`: Changes the star limit globally.
 * `userlist <targetServerID>`: Returns a list of users in the provided server.
   * Unreliable, doesn't work if servers are big enough to break the character limit on this command.
