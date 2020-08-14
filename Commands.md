@@ -23,6 +23,7 @@ These commands return (or create) some kind of (hopefully usefull) information.
   * Displays the balance of the user. Read Shinx Store for more information.
 
 ### Automation:
+Commands to automate common tasks like introductions and role management.
 * `bio <text>`: Creates a biography that will be shown in `userinfo`.
 * `role <roleName>`: Adds the specified role to the user.
   * `role help`: Returns a list of selfassignable roles.
