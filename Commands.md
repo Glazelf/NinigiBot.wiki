@@ -41,7 +41,7 @@ Commands to automate common tasks like introductions and role management.
     > **Pokémon:**  
     > Squirtle, Jigglypuff, Slowpoke, Flareon, Snorlax, Mewtwo, Mew, Wooper, Espeon, Scizor, Heracross, Celebi, Torchic, Lotad, Turtwig, Chimchar, Piplup, Shinx, Pachirisu, Gible, Glaceon, Gliscor, Gallade, Azelf, Oshawott, Maractus, Reshiram, Lurantis, Dracovish  
     > **Not Pokémon:**  
-    > Dango, Jojo, Stitch  
+    > Dango, Jojo, Kuzco, Stitch  
     > **Interactions:**  
     > Hug
   * Target only works for gif categories sorted under `Interactions/Emotions`.
