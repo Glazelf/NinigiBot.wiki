@@ -60,7 +60,7 @@ Commands to automate common tasks like introductions and role management.
 
 ### Moderation:
 These commands require admin permissions to use.
-* `addrole <roleName`: Makes a role selfassignable using `role`.
+* `addrole <roleName>`: Makes a role selfassignable using `role`.
 * `bioreset <userTag>`: Resets the target's biography.
   * Requires administrator permissions on the user.
 * `mute <UserTag> <time>`: Mutes the target for an amount of time.
