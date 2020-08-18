@@ -24,7 +24,7 @@ These commands return (or create) some kind of (hopefully usefull) information.
 
 ### Automation:
 Commands to automate common tasks like introductions and role management.
-* `birthday dd-mm`: Adds your birthday to be shown in `userinfo`.
+* `birthday <dd-mm>`: Adds your birthday to be shown in `userinfo`.
 * `bio <text>`: Creates a biography that will be shown in `userinfo`.
 * `role <roleName>`: Adds the specified role to the user.
   * `role help`: Returns a list of selfassignable roles.
