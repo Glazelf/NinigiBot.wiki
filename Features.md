@@ -9,7 +9,12 @@ To enable logging, simply create the channel `#log`.
   * Members joining
   * Members leaving
 
+### Money
+* Money can be automatically obtained from talking, max 1 per minute.
+* Every sunday, a lottery will be held for all members who own a Lottery Ticket, these can be bought from the shop.
+
 ### Starboard
 To enable the starboard, simply create the channel `#starboard`.
 * The bot will post messages here that gain a certain amount of ⭐ reactions.
   * To check the required amount, you can use the command `starlimit`.
+
