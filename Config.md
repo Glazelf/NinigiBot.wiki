@@ -2,6 +2,8 @@ In order to run the bot, you will need to create a file called `config.json` in 
 This config file requires the following fields:  
 `{`  
   `"botServerID": "",`  
+  `"giphy": "",
+  `"ownerID": "",
   `"token": ""`  
 `}`  
 
@@ -16,6 +18,8 @@ After filling in the config.json fields and creating a database, you can start t
 * `botServerID`: The ID of the server your bot will be most used in, limits a few commands to this server.
   * Example: `549214833858576395`
   * The commands this limits are mostly useless outside of _my_ server, so don't worry about it too much, this bot was created for my own comfort first and foremost and global use is not often taken into account.
+*  `giphy`: Giphy token, used in a few random gif searches.
+*  `ownerID`: ID of the person hosting the bot, grants access to owner only commands.
 * `token`: Bot login token.
   * You can request this by creating an application at the [Discord Developer Portal](https://discord.com/developers/applications).
   * After creating it the token can be found [here](https://i.imgur.com/yjK6wPk.png).
