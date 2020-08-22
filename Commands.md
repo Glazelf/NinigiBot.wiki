@@ -51,9 +51,11 @@ Commands to automate common tasks like introductions and role management.
 * `shoot <target>`: Shoots the target.
   * Target can be either a user or an object.
 
-### Shinx store:
+### Money:
 * `buy <item>`: Buys the specified item from the store.
   * No refunds accepted.
+* `coinflip <amount>`: Gambles the amount specified. If you flip heads, you win the specified amount. If you flip tails, you lose the specified amount.
+  * Slightly rigged in the house's favor, you only have 5/11 or 45.45% chance to win.
 * `shop`: Displays the items available to buy from the store.
 * `transfer <number> <userTag>`: Transfer the specified amount of money from the author to the specified user.
   * Action is not reversible.
