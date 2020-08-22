@@ -2,12 +2,10 @@ In order to run the bot, you will need to create a file called `config.json` in 
 This config file requires the following fields:  
 `{`  
   `"botAccount": "",`  
-  `"botChannelID": "",`  
   `"botID": "",`  
   `"botName": "",`  
   `"botServerID": "",`  
-  `"token": "",`  
-  `"prefix": ""`  
+  `"token": ""`  
 `}`  
 
 You will also need to create an empty database with the correct fields. Luckily, this can be done by running the following command in the root folder of the repository:  
@@ -20,8 +18,6 @@ After filling in the config.json fields and creating a database, you can start t
 ### Fields config.json
 * `botAccount`: The tag of the bot.
   * Example: `Ninigi#2721`
-* `botChannelID`: The ID of the channel your bot will be most used in, limits a few commands to that channel.
-  * Example: `614979959156375567`
 * `botID`: ID of the bot account.
   * Example: `592760951103684618`
 * `botName`: Account name of the bot.
@@ -32,5 +28,3 @@ After filling in the config.json fields and creating a database, you can start t
 * `token`: Bot login token.
   * You can request this by creating an application at the [Discord Developer Portal](https://discord.com/developers/applications).
   * After creating it the token can be found [here](https://i.imgur.com/yjK6wPk.png).
-* `prefix`: Prefix of the bot.
-  * Example: `?`
