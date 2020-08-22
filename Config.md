@@ -28,3 +28,6 @@ After filling in the config.json fields and creating a database, you can start t
 * `token`: Bot login token.
   * You can request this by creating an application at the [Discord Developer Portal](https://discord.com/developers/applications).
   * After creating it the token can be found [here](https://i.imgur.com/yjK6wPk.png).
+
+
+If you still seek more customization, you can look into editing the globalVars, found at the bottom of `ready.js`. Though these are planned to be changable per server in the future, so the benefit of hardcoding them yourself should be minimal.
