@@ -5,7 +5,6 @@ The following commands can be used with this bot:
 These commands return (or create) some kind of (hopefully usefull) information.
 * `avatar <targetUser>`: Returns the avatar of the targeted user.
   * You can either tag the target or provide their userID.
-  * Currently doesn't support gifs, will return their first frame as an image.
 * `convert <type> <number>`: Converts systems associated to the USA to other, more commonly used ones.
   * Converts Fahrenheit to Celsius.
   * Converts feet to meters.
@@ -30,6 +29,7 @@ Commands to automate common tasks like introductions and role management.
   * `role help`: Returns a list of selfassignable roles.
   * If the user already has the specified role, it will be removed instead.
 * `switch <friencode>`: Adds your Nintendo Switch friend code to `userinfo`.
+  * Using without a code instead returns your friend code, if you already set it before.
   * Supported formats:
     * `SW-1234-1234-1234`
     * `1234-1234-1234`
@@ -48,10 +48,10 @@ Commands to automate common tasks like introductions and role management.
   * Target only works for gif categories sorted under `Interactions/Emotions`.
 * `say <message>`: Creates a quote of you saying things and returns it.
   * If bot owner, you can use this command to have the bot say anything, disabled for other users to avoid abuse.
-* `shoot <target>`: Shoots the target.
-  * Target can be either a user or an object.
 
 ### Money:
+* `balance <targetUser>`: Shows the balance of the specified user.
+  * If no user is specified, it defaults to yourself.
 * `buy <item>`: Buys the specified item from the store.
   * No refunds accepted.
 * `coinflip <amount>`: Gambles the amount specified. If you flip heads, you win the specified amount. If you flip tails, you lose the specified amount.
@@ -64,7 +64,7 @@ Commands to automate common tasks like introductions and role management.
 ### Moderation:
 These commands require admin permissions to use.
 * `addrole <roleName>`: Makes a role selfassignable using `role`.
-* `bioreset <userTag>`: Resets the target's biography.
+* `bioreset <targetUser>`: Resets the target's biography.
   * Requires administrator permissions on the user.
 * `mute <UserTag> <time>`: Mutes the target for an amount of time.
   * Time is in minutes.
