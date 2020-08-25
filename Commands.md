@@ -12,7 +12,6 @@ These commands return (or create) some kind of (hopefully usefull) information.
 * `help`: Returns some helpful information about the bot.
   * Might beautify it later to present the commands in Discord in a nice embed, but for now I prefer linking to this page since it supports markdown, has no character limit and doesn't take a commit to each seperate file to change.
 * `info`: Returns information about the bot.
-* `leaderboard`: Displays the top 10 users who have the most amount of money at that moment across all servers.
 * `ping`: Returns a placeholder message, then edits it with the ping.
 * `serverinfo`: Returns information about the server.
 * `starlimit`: Returns the amount of ⭐ reactions a message needs to appear on #starboard.
@@ -46,6 +45,7 @@ Commands to automate common tasks like introductions and role management.
   * No refunds accepted.
 * `coinflip <amount>`: Gambles the amount specified. If you flip heads, you win the specified amount. If you flip tails, you lose the specified amount.
   * Slightly rigged in the house's favor, you only have 5/11 or 45.45% chance to win.
+* `leaderboard`: Displays the top 10 users who have the most amount of money at that moment across all servers.
 * `roulette`: Starts a roulette minigame, where you bet money on slots. Payout is 36x the money you invested on that slot. The game will keep restarting automatically untill noone places a bet for 10 seconds.
   * `bet <amount>, <slots>`: Bets the specified amount of money on every specified number.
     * Example: `bet 10, 1-4 6 9`. This will bet 10 money on slots 1, 2, 3, 4, 6 and 9.
