@@ -89,6 +89,7 @@ These commands require ownership of the bot to use.
 * `invitelist <targetServerID>`: Returns a list of invites in the provided server.
 * `kill`: Shuts down the bot.
 * `reload <commandName>`: Reloads the provided command.
+  * Currently not functional due to a restructuring in folders.
 * `restart`: Restarts the bot.
 * `serverlist`: Returns a list of servers the bot is in.
 * `starlimit <number>`: Changes the star limit globally.
