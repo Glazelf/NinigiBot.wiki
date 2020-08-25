@@ -21,7 +21,7 @@ These commands return (or create) some kind of (hopefully usefull) information.
   * If no target is specified, will return information about the user instead.
   * Displays the balance of the user. Read Shinx Store for more information.
 
-### Automation:
+### Auto:
 Commands to automate common tasks like introductions and role management.
 * `birthday <dd-mm>`: Adds your birthday to be shown in `userinfo`.
 * `bio <text>`: Creates a biography that will be shown in `userinfo`.
@@ -66,8 +66,8 @@ Commands to automate common tasks like introductions and role management.
   * Action is not reversible.
 * `use <itemName>`: Uses an item from your inventory.
 
-### Moderation:
-These commands require admin permissions to use.
+### Mod:
+These commands require moderative or even admin permissions to use.
 * `addrole <roleName>`: Makes a role selfassignable using `role`.
 * `bioreset <targetUser>`: Resets the target's biography.
   * Requires administrator permissions on the user.
