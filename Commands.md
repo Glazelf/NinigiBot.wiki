@@ -10,7 +10,7 @@ These commands return (or create) some kind of (hopefully usefull) information.
   * Converts feet to meters.
   * Converts lbs to kilos.
 * `help`: Returns some helpful information about the bot.
-  * Might beautify it later to present the commands in Discord in a nice embed, but for now I prefer linking to this page since it supports markdown and stuff.
+  * Might beautify it later to present the commands in Discord in a nice embed, but for now I prefer linking to this page since it supports markdown, has no character limit and doesn't take a commit to each seperate file to change.
 * `info`: Returns information about the bot.
 * `leaderboard`: Displays the top 10 users who have the most amount of money at that moment across all servers.
 * `ping`: Returns a placeholder message, then edits it with the ping.
