@@ -36,19 +36,6 @@ Commands to automate common tasks like introductions and role management.
     * `1234 1234 1234`
     * `123412341234`
 
-### Fun:
-* `gif <category> <target>`: Returns a gif of the specified category interacting with the target.
-  * Possible categories:   
-    > **Pokémon:**  
-    > Squirtle, Jigglypuff, Slowpoke, Flareon, Snorlax, Mewtwo, Mew, Wooper, Espeon, Scizor, Heracross, Celebi, Torchic, Lotad, Turtwig, Chimchar, Piplup, Shinx, Pachirisu, Gible, Glaceon, Gliscor, Gallade, Azelf, Oshawott, Maractus, Reshiram, Lurantis, Dracovish  
-    > **Not Pokémon:**  
-    > Dango, Jojo, Kuzco, Stitch  
-    > **Interactions:**  
-    > Hug
-  * Target only works for gif categories sorted under `Interactions/Emotions`.
-* `say <message>`: Creates a quote of you saying things and returns it.
-  * If bot owner, you can use this command to have the bot say anything, disabled for other users to avoid abuse.
-
 ### Money:
 * `balance <targetUser>`: Shows the balance of the specified user.
   * If no user is specified, it defaults to yourself.
@@ -65,6 +52,19 @@ Commands to automate common tasks like introductions and role management.
 * `transfer <number> <userTag>`: Transfer the specified amount of money from the author to the specified user.
   * Action is not reversible.
 * `use <itemName>`: Uses an item from your inventory.
+
+### Other:
+* `gif <category> <target>`: Returns a gif of the specified category interacting with the target.
+  * Possible categories:   
+    > **Pokémon:**  
+    > Squirtle, Jigglypuff, Slowpoke, Flareon, Snorlax, Mewtwo, Mew, Wooper, Espeon, Scizor, Heracross, Celebi, Torchic, Lotad, Turtwig, Chimchar, Piplup, Shinx, Pachirisu, Gible, Glaceon, Gliscor, Gallade, Azelf, Oshawott, Maractus, Reshiram, Lurantis, Dracovish  
+    > **Not Pokémon:**  
+    > Dango, Jojo, Kuzco, Stitch  
+    > **Interactions:**  
+    > Hug
+  * Target only works for gif categories sorted under `Interactions/Emotions`.
+* `say <message>`: Creates a quote of you saying things and returns it.
+  * If bot owner, you can use this command to have the bot say anything, disabled for other users to avoid abuse.
 
 ### Mod:
 These commands require moderative or even admin permissions to use.
