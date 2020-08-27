@@ -85,6 +85,7 @@ These commands require moderative or even admin permissions to use.
 These commands require ownership of the bot to use.
 * `addmoney <number> <targetTag>`: Adds money to the target.
 * `channellist <targetServerID>`: Returns a list of channels in the provided server.
+  * Unreliable, doesn't work if servers are big enough to break the character limit on this command.
 * `dm <targetID> <message>`: Sends a DM to the target user.
 * `invitelist <targetServerID>`: Returns a list of invites in the provided server.
 * `kill`: Shuts down the bot.
