@@ -28,7 +28,7 @@ Commands to automate common tasks like introductions and role management.
 * `birthday <dd-mm>`: Adds your birthday to be shown in `userinfo`.
 * `role <roleName>`: Adds the specified role to the user.
   * `role help`: Returns a list of selfassignable roles.
-  * Can be used by mods like `role <roleName> <targetUser>` to edit the target's roles.
+  * `role <roleName> <targetUser>` can be used by mods to edit the target's roles.
   * If the user already has the specified role, it will be removed instead.
 * `switch <friencode>`: Adds your Nintendo Switch friend code to `userinfo`.
   * Using without a code instead returns your friend code, if you already set it before.
