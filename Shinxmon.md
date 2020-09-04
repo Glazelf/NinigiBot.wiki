@@ -9,15 +9,15 @@ These are extra features the bot has that don't require commands.
 ### Taking care of Shinx
 Shinx is your new pet and as his owner you have to take care of him. You can check out his status at any time using `?shinx data`.  
 ![](https://i.imgur.com/hRHH2LI.png)
-* Nickname: You can change it as you wish using `?shinx nick <nickname>` and change it to a nickname with a limit of 10 characters.
-* Owner: It displays your nickname.
-* Belly: The less, the more hungry Shinx is. You can increase it using `?shinx feed <food>`. Make sure you have bought food! You can see the food available by using the command `?shop food`.
-* Sleep: The less, the more tired Shinx is. When it reaches 0, he will automatically go to sleep and wake up after 4 hours. You can try to force sleep using `?shinx tap`. The higher sleep is, the less likely to work.
-* Friendship: How much Shinx likes you. You can increase it by using `?shinx play`. That will drain some sleep and belly. Be careful, using this command with low energy may not be good for him!
-* The time you met Shinx. 
-* The Item Shinx is holding. Only useful for battles.
-* Shinx level. The higher it is, the better he will perform on battles.
-* It will appear if Shinx is sleeping. During sleep, Shinx will not obey other commands until he wakes up!
+1. Nickname: You can change it as you wish using `?shinx nick <nickname>` and change it to a nickname with a limit of 10 characters.
+2. Owner: It displays your nickname.
+3. Belly: The less, the more hungry Shinx is. You can increase it using `?shinx feed <food>`. Make sure you have bought food! You can see the food available by using the command `?shop food`.
+4. Sleep: The less, the more tired Shinx is. When it reaches 0, he will automatically go to sleep and wake up after 4 hours. You can try to force sleep using `?shinx tap`. The higher sleep is, the less likely to work.
+5. Friendship: How much Shinx likes you. You can increase it by using `?shinx play`. That will drain some sleep and belly. Be careful, using this command with low energy may not be good for him!
+6. The time you met Shinx. 
+7. The Item Shinx is holding. Only useful for battles.
+8. Shinx level. The higher it is, the better he will perform on battles.
+9. It will appear if Shinx is sleeping. During sleep, Shinx will not obey other commands until he wakes up!
 
 ### Talking with Shinx
 Whenever you are bored, you can type `?shinx` in order to talk with Shinx. Who know what will he say?  
@@ -35,9 +35,9 @@ When you purchase your item, it will permanently be associated to your invetory.
 ### The combat
 You can challenge someone to a battle by using `?battle <target>`. If the opponent accepts, the battle will start. By doing so, both Shinxes will start an automatic turn based battle, in which damage works like Super Smash Bros series.  
 ![](https://i.imgur.com/donvfoU.png)  
-* The owner's name. Don't get confused!
-* This will appear if Shinx is on geass mode5
-* The HP. It will be green when if below 50%, yellow between 50% and 75%, red between 75% and 100%, orange between 100% and 200% and finally purple if greater than 200%. As said before, it should not be confused with the main games HP, it works like Smash games. The greater it is, the more likely you are to die from enemies attacks.
+1. The owner's name. Don't get confused!
+2. This will appear if Shinx is on geass mode5
+3. The HP. It will be green when if below 50%, yellow between 50% and 75%, red between 75% and 100%, orange between 100% and 200% and finally purple if greater than 200%. As said before, it should not be confused with the main games HP, it works like Smash games. The greater it is, the more likely you are to die from enemies attacks.
 
 #### How moves work
 During combat, Shinx will act on his own and select a random move from battle. The only way you can make sure he uses more powerful moves is by raising his level. Thats actually the only thing level does.
