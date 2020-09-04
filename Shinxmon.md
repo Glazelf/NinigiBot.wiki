@@ -7,7 +7,7 @@
 These are extra features the bot has that don't require commands.
 
 ### Taking care of Shinx
-Shinx is your new pet and as his owner you have to take care of him. You can check out his status at any time using `?shinx data`.
+Shinx is your new pet and as his owner you have to take care of him. You can check out his status at any time using `?shinx data`.  
 ![](https://i.imgur.com/hRHH2LI.png)
 * Nickname: You can change it as you wish using `?shinx nick <nickname>` and change it to a nickname with a limit of 10 characters.
 * Owner: It displays your nickname.
