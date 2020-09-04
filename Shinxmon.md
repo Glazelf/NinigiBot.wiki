@@ -1,4 +1,4 @@
-![](https://i.imgur.com/0Gnpp7C.png)
+![](https://i.imgur.com/0Gnpp7C.png?size=256)
 ***
 
 Work on progress
