@@ -12,6 +12,7 @@ These commands return (or create) some kind of (hopefully usefull) information.
 * `help`: Returns some helpful information about the bot.
   * Might beautify it later to present the commands in Discord in a nice embed, but for now I prefer linking to this page since it supports markdown, has no character limit and doesn't take a commit to each seperate file to change.
 * `info`: Returns information about the bot.
+* `inventory`: Lists the items the user has.
 * `ping`: Returns a placeholder message, then edits it with the ping.
 * `serverinfo`: Returns information about the server.
 * `starlimit`: Returns the amount of ⭐ reactions a message needs to appear on #starboard.
@@ -54,6 +55,20 @@ Commands to automate common tasks like introductions and role management.
 * `transfer <number> <userTag>`: Transfer the specified amount of money from the author to the specified user.
   * Action is not reversible.
 * `use <itemName>`: Uses an item from your inventory.
+
+### Shinxmon
+* `battle <target>`: Challenges the target to a battle.
+* `shinx`: Interacts with your Shinx!
+  * `shinx data`: Displays your Shinx's summary.
+  * `shinx equip <item>`: Equips an item from your inventory to Shinx.
+  * `shinx feed <item>`: Feeds Shinx some food.
+  * `shinx gender`: Changes your character's gender.
+  * `shinx nick <nickname>`: Changes Shinx's nickname.
+  * `shinx play`: Take Shinx outside to play.
+  * `shinx tap`: Tell Shinx to take a nap.
+  * `shinx shiny`: Makes your Shinx shiny.
+    * Requires a Shiny Charm key item.
+    * Using this again will revert the shiny effect.
 
 ### Other:
 * `gif <category> <target>`: Returns a gif of the specified category interacting with the target.
