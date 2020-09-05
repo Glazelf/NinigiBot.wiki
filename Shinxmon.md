@@ -79,6 +79,6 @@ When the battle has ended up, Shinx affinity will have increased or decreased de
 
 By default, you will look like Dawn. However, you can change this at any time by using the command `?shinx gender`. That way you can look like Lucas too!
 
-<a href="url"><img src="https://i.imgur.com/UhE4es1.png" height="252" width="368" ></br></a>  
+<a href="url"><img src="https://i.imgur.com/UhE4es1.png" height="191" width="368" ></br></a>  
  
 
