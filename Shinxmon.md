@@ -70,7 +70,9 @@ The experience gained by Shinx works with the same formula as it did on the four
 
 When Shinx levels up, apart from boosting his chances of using better moves, he may get items as special rewards. There are exclusive accessories not available in shops that can only be acquired by this method. 
 
+#### After the combat
 
+When the battle has ended up, Shinx affinity will have increased or decreased depending on the outcome of the combat. In addition, he will feel more sleepy and hungry due to the amount of energy consumed. Taking care of him after combat is even more important than before of it!
 
 ### Other features
 #### Changing the trainers gender  
