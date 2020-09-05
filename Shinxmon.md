@@ -12,7 +12,7 @@ Shinx is your new pet and as his owner you have to take care of him. You can che
 1. Nickname: You can change it as you wish using `?shinx nick <nickname>` and change it to a nickname with a limit of 10 characters.
 2. Owner: It displays your nickname.
 3. Belly: The less, the more hungry Shinx is. You can increase it using `?shinx feed <food>`. Make sure you have bought food! You can see the food available by using the command `?shop food`.
-4. Sleep: The less, the more tired Shinx is. When it reaches 0, he will automatically go to sleep and wake up after 4 hours. You can try to force sleep using `?shinx tap`. The higher sleep is, the less likely to work.
+4. Sleep: The less, the more tired Shinx is. When it reaches 0, he will automatically go to sleep and wake up after 4 hours. You force sleep or wake him up at any time by using the command `?shinx tap`
 5. Friendship: How much Shinx likes you. You can increase it by using `?shinx play`. That will drain some sleep and belly. Be careful, using this command with low energy may not be good for him!
 6. The time you met Shinx. 
 7. The Item Shinx is holding. Only useful for battles.
