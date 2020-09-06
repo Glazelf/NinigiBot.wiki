@@ -56,6 +56,14 @@ Commands to automate common tasks like introductions and role management.
   * Action is not reversible.
 * `use <itemName>`: Uses an item from your inventory.
 
+### Music
+* `music`: Main command, doesn't do anything on its own at the moment.
+  * `music play <link>`: Plays a Youtube link.
+  * `music skip`: Skips a song, moving to the next song in queue.
+    * Not functional at this moment.
+  * `music stop`: Disconnects the bot from the voice channel.
+
+
 ### Shinxmon
 * `battle <target>`: Challenges the target to a battle.
 * `shinx`: Interacts with your Shinx!
