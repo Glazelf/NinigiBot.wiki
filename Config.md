@@ -2,7 +2,7 @@ In order to run the bot, you will need to create a file called `config.json` in 
 This config file requires the following fields:  
 `{`  
   `"botServerID": "",`  
-  `"devChannelID": "",
+  `"devChannelID": "",  
   `"giphy": "",`  
   `"ownerID": "",`  
   `"token": ""`  
