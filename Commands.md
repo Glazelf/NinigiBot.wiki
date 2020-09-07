@@ -45,7 +45,8 @@ Commands to automate common tasks like introductions and role management.
 * `buy <item>`: Buys the specified item from the store.
   * No refunds accepted.
 * `coinflip <amount>`: Gambles the amount specified. If you flip heads, you win the specified amount. If you flip tails, you lose the specified amount.
-* `leaderboard`: Displays the top 10 users who have the most amount of money at that moment across all servers.
+* `leaderboard`: Displays the top 10 users who have the most money across all servers.
+  * `leaderboard server`: Displays the top 10 users who have the most money in the current server.
 * `roulette`: Starts a roulette minigame, where you bet money on slots. Payout is 36x the money you invested on that slot. The game will keep restarting automatically untill noone places a bet for 10 seconds.
   * `bet <amount>, <slots>`: Bets the specified amount of money on every specified number.
     * Example: `bet 10, 1-4 6 9`. This will bet 10 money on slots 1, 2, 3, 4, 6 and 9.
