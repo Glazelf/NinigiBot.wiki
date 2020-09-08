@@ -86,6 +86,7 @@ Commands to automate common tasks like introductions and role management.
     > **Interactions:**  
     > Hug
   * Target only works for gif categories sorted under `Interactions/Emotions`.
+* `magicconch <question>`: Ask the Magic Conch for its wisdom.
 * `say <message>`: Creates a quote of you saying things and returns it.
   * If bot owner, you can use this command to have the bot say anything, disabled for other users to avoid abuse.
 
