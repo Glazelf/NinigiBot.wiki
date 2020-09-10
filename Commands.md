@@ -93,8 +93,10 @@ Commands to automate common tasks like introductions and role management.
 ### Mod:
 These commands require moderative or even admin permissions to use.
 * `addrole <roleName>`: Makes a role selfassignable using `role`.
+* `ban <userTag> <reason>`: Bans the tagged user for the reason specified.
 * `bioreset <targetUser>`: Resets the target's biography.
   * Requires administrator permissions on the user.
+* `kick <userTag> <reason>`: Kicks the tagged user for the reason specified.
 * `mute <UserTag> <time>`: Mutes the target for an amount of time.
   * Time is in minutes.
   * Default time is 60 minutes if unspecified.
