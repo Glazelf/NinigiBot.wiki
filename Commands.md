@@ -101,6 +101,8 @@ These commands require moderative or even admin permissions to use.
 * `purge <number> <UserTag>`: Bulk deletes a number of messages.
   * Tagging a user is optional, doing this will delete the last `<number>` messages sent by that user.
   * Discord doesn't allow more than 100 messages to be deleted at once and doesn't allow messages older than 14 days to be bulk deleted.
+* `togglechannel <channel>`: Disabled/enables commands in the specified channel.
+  * Currently the channel has to be specified by either its name or ID, not a tag.
 
 ### Owner:
 These commands require ownership of the bot to use.
