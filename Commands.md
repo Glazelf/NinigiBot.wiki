@@ -52,6 +52,7 @@ Commands to automate common tasks like introductions and role management.
     * Example: `bet 10, 1-4 6 9`. This will bet 10 money on slots 1, 2, 3, 4, 6 and 9.
     * Only works when a roulette is ongoing.
     * You will need the amount you specified multiplied by the amount of slots you specified, not just the amount you specified unless you bet on only one number.
+* `rps <choice> <amount>`: Play Rock Paper Scissor against the bot.
 * `shop`: Displays the items available to buy from the store.
 * `transfer <number> <userTag>`: Transfer the specified amount of money from the author to the specified user.
   * Action is not reversible.
