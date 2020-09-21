@@ -79,7 +79,7 @@ Commands to automate common tasks like introductions and role management.
 * `fallguys`: Doesn't do anything (yet) without subcommands.
   * Aliases: `fg`.
   * `fallguys store`: Displays the current Featured shop items on PC.
-  * `fallguys store <number>`: Displays more information about Featured shop item nr. <number>.
+  * `fallguys store <number>`: Displays more information about Featured shop item nr. `<number>`.
 
 ### Music
 * `play <link>`: Plays a Youtube link.
