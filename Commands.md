@@ -4,34 +4,46 @@ The following commands can be used with this bot:
 ### Info:
 These commands return (or create) some kind of (hopefully usefull) information.
 * `avatar <targetUser>`: Returns the avatar of the targeted user.
+  * Aliases: `avi`, `pfp`.
   * You can either tag the target or provide their userID.
+* `botinfo`: Returns information about the bot.
+  * Aliases: `bot`, `info`.
 * `convert <type> <number>`: Converts systems associated to the USA to other, more commonly used ones.
+  * Aliases: `conv`.
   * Converts Fahrenheit to Celsius.
   * Converts feet to meters.
   * Converts lbs to kilos.
 * `help`: Returns some helpful information about the bot.
   * Might beautify it later to present the commands in Discord in a nice embed, but for now I prefer linking to this page since it supports markdown, has no character limit and doesn't take a commit to each seperate file to change.
-* `info`: Returns information about the bot.
 * `inventory`: Lists the items the user has.
+  * Aliases: `inv`, `items`.
 * `ping`: Returns a placeholder message, then edits it with the ping.
+  * Aliases: `pong`.
 * `serverinfo`: Returns information about the server.
+  * Aliases: `server`.
 * `starlimit`: Returns the amount of ⭐ reactions a message needs to appear on #starboard.
+  * Aliases: `sl`.
 * `sysbot`: Returns online checks about the various sysbots in the home server.
+  * Aliases: `sb`.
   * Only works in the home server, as this is the only server that has these sysbots.
 * `userinfo <targetUser>`: Returns information about the target user.
+  * Aliases: `user`.
   * User can be specified by either tagging them or providing their userID.
   * If no target is specified, will return information about the user instead.
   * Displays the balance of the user. Read Shinx Store for more information.
 
 ### Auto:
 Commands to automate common tasks like introductions and role management.
-* `bio <text>`: Creates a biography that will be shown in `userinfo`.
+* `biography <text>`: Creates a biography that will be shown in `userinfo`.
+  * Aliases: `bio`.
 * `birthday <dd-mm>`: Adds your birthday to be shown in `userinfo`.
+  * Aliases: `bday`, `birth`.
 * `role <roleName>`: Adds the specified role to the user.
   * `role help`: Returns a list of selfassignable roles.
   * `role <roleName> <targetUser>` can be used by mods to edit the target's roles.
   * If the user already has the specified role, it will be removed instead.
 * `switch <friencode>`: Adds your Nintendo Switch friend code to `userinfo`.
+  * Aliases: `friendcode`, `fc`.
   * Using without a code instead returns your friend code, if you already set it before.
   * Supported formats:
     * `SW-1234-1234-1234`
@@ -41,11 +53,14 @@ Commands to automate common tasks like introductions and role management.
 
 ### Money:
 * `balance <targetUser>`: Shows the balance of the specified user.
+  * Aliases: `money`.
   * If no user is specified, it defaults to yourself.
 * `buy <item>`: Buys the specified item from the store.
   * No refunds accepted.
 * `coinflip <amount>`: Gambles the amount specified. If you flip heads, you win the specified amount. If you flip tails, you lose the specified amount.
+  * Aliases: `cf`, `flip`.
 * `leaderboard`: Displays the top 10 users who have the most money in the current server.
+  * Aliases: `lb`.
   * `leaderboard global`: Displays the top 10 users who have the most money across all servers.
 * `roulette`: Starts a roulette minigame, where you bet money on slots. Payout is 36x the money you invested on that slot. The game will keep restarting automatically untill noone places a bet for 10 seconds.
   * `bet <amount>, <slots>`: Bets the specified amount of money on every specified number.
@@ -54,14 +69,21 @@ Commands to automate common tasks like introductions and role management.
     * You will need the amount you specified multiplied by the amount of slots you specified, not just the amount you specified unless you bet on only one number.
 * `rps <choice> <amount>`: Play Rock Paper Scissor against the bot.
 * `shop`: Displays the items available to buy from the store.
+  * Aliases: `store`.
 * `transfer <number> <userTag>`: Transfer the specified amount of money from the author to the specified user.
+  * Aliases: `give`.
   * Action is not reversible.
 * `use <itemName>`: Uses an item from your inventory.
+
+### Games
+* `fallguys`: Doesn't do anything (yet) without subcommands.
+  * Aliases: `fg`.
+  * `fallguys store`: Displays the current Featured shop items on PC.
+  * `fallguys store <number>`: Displays more information about Featured shop item nr. <number>.
 
 ### Music
 * `play <link>`: Plays a Youtube link.
 * `stop`: Disconnects the bot from the voice channel.
-
 
 ### Shinxmon
 * `battle <target>`: Challenges the target to a battle.
@@ -89,6 +111,7 @@ Commands to automate common tasks like introductions and role management.
   * Target only works for gif categories sorted under `Interactions/Emotions`.
 * `invert <targetUser>`: Returns the avatar of the target, but inverted!
 * `magicconch <question>`: Ask the Magic Conch for its wisdom.
+  * Aliases: `mc`.
 * `say <message>`: Creates a quote of you saying things and returns it.
   * If bot owner, you can use this command to have the bot say anything, disabled for other users to avoid abuse.
 
@@ -112,14 +135,18 @@ These commands require moderative or even admin permissions to use.
 These commands require ownership of the bot to use.
 * `addmoney <number> <targetTag>`: Adds money to the target.
 * `channellist <targetServerID>`: Returns a list of channels in the provided server.
+  * Aliases: `channels`.
   * Unreliable, doesn't work if servers are big enough to break the character limit on this command.
 * `dm <targetID> <message>`: Sends a DM to the target user.
 * `invitelist <targetServerID>`: Returns a list of invites in the provided server.
+  * Aliases: `invites`.
 * `kill`: Shuts down the bot.
 * `reload <commandName>`: Reloads the provided command.
   * Currently not functional due to a restructuring in folders.
 * `restart`: Restarts the bot.
 * `serverlist`: Returns a list of servers the bot is in.
+  * Aliases: `servers`.
 * `starlimit <number>`: Changes the star limit globally.
 * `userlist <targetServerID>`: Returns a list of users in the provided server.
+  * Aliases: `users`.
   * Unreliable, doesn't work if servers are big enough to break the character limit on this command.
