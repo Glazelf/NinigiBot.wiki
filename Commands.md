@@ -101,13 +101,13 @@ Commands to automate common tasks like introductions and role management.
 
 ### Other:
 * `gif <category> <target>`: Returns a gif of the specified category interacting with the target.
-  * Possible categories:   
+  * Possible categories:    
     > **Pokémon:**  
-    > Squirtle, Jigglypuff, Slowpoke, Flareon, Snorlax, Mewtwo, Mew, Wooper, Espeon, Scizor, Heracross, Celebi, Torchic, Lotad, Turtwig, Chimchar, Piplup, Shinx, Pachirisu, Gible, Glaceon, Gliscor, Gallade, Azelf, Oshawott, Maractus, Reshiram, Lurantis, Dracovish  
+    > Squirtle, Jigglypuff, Slowpoke, Flareon, Snorlax, Mewtwo, Mew, Wooper, Espeon, Scizor, Heracross, Celebi, Torchic, Lotad, Turtwig, Chimchar, Piplup, Shinx, Pachirisu, Gible, Glaceon, Gliscor, Gallade, Azelf, Oshawott, Maractus, Zweilous, Reshiram, Lurantis, Dracovish  
     > **Not Pokémon:**  
-    > Dango, Jojo, Kuzco, Stitch  
+    > Dango, Jojo, Stitch, Kuzco  
     > **Interactions:**  
-    > Hug
+    > Hug`  
   * Target only works for gif categories sorted under `Interactions/Emotions`.
 * `invert <targetUser>`: Returns the avatar of the target, but inverted!
 * `magicconch <question>`: Ask the Magic Conch for its wisdom.
