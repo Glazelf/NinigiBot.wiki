@@ -53,7 +53,7 @@ Commands to automate common tasks like introductions and role management.
 
 ### Money:
 * `balance <targetUser>`: Shows the balance of the specified user.
-  * Aliases: `money`.
+  * Aliases: `bal`, `money`.
   * If no user is specified, it defaults to yourself.
 * `buy <item>`: Buys the specified item from the store.
   * No refunds accepted.
