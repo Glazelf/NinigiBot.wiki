@@ -11,7 +11,6 @@ To enable logging, simply create the channel `#log`.
   * Edited messages
   * Members joining
   * Members leaving
-  * Members being banned
 
 ### Money
 * Money can be automatically obtained from talking, max 1 per minute.
