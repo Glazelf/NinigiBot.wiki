@@ -14,7 +14,7 @@ To enable logging, simply create the channel `#log`.
 
 ### Money
 * Money can be automatically obtained from talking, max 1 per minute.
-* Every sunday, a lottery will be held for all members who own a Lottery Ticket, these can be bought from the shop.
+* Every saturday, a lottery will be held for all members who own a Lottery Ticket, these can be bought from the shop.
 
 ### Music
 * In order to use music commands, you will need to download [FFmpeg](https://ffmpeg.org/download.html) to the root folder of the project.
