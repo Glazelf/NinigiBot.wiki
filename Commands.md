@@ -82,6 +82,9 @@ Commands to automate common tasks like introductions and role management.
   * `fallguys store <number>`: Displays more information about Featured shop item nr. `<number>`.
 * `pokemon <pokemonName>`: Displays information about a Pokémon.
   * Aliases: `pkmn`, `pkm`.
+  * `pokemon ability <abilityName>`: Displays information about an ability.
+  * `pokemon item <itemName>`: Displays information about an item.
+  * `pokemon move <moveName>`: Displays information about a move.
   * Still heavily W.I.P.
 
 ### Music
