@@ -80,6 +80,9 @@ Commands to automate common tasks like introductions and role management.
   * Aliases: `fg`.
   * `fallguys store`: Displays the current Featured shop items on PC.
   * `fallguys store <number>`: Displays more information about Featured shop item nr. `<number>`.
+* `pokemon <pokemonName>`: Displays information about a Pokémon.
+  * Aliases: `pkmn`, `pkm`.
+  * Still heavily W.I.P.
 
 ### Music
 * `play <link>`: Plays a Youtube link.
