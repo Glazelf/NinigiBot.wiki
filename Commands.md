@@ -20,7 +20,7 @@ These commands return (or create) some kind of (hopefully usefull) information.
 * `ping`: Returns a placeholder message, then edits it with the ping.
   * Aliases: `pong`.
 * `serverinfo`: Returns information about the server.
-  * Aliases: `server`.
+  * Aliases: `server`, `guild`, `guildinfo`.
 * `starlimit`: Returns the amount of ⭐ reactions a message needs to appear on #starboard.
   * Aliases: `sl`.
 * `sysbot`: Returns online checks about the various sysbots in the home server.
