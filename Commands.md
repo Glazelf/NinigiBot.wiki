@@ -27,7 +27,7 @@ These commands return (or create) some kind of (hopefully usefull) information.
   * Aliases: `sb`.
   * Only works in the home server, as this is the only server that has these sysbots.
 * `userinfo <targetUser>`: Returns information about the target user.
-  * Aliases: `user`.
+  * Aliases: `user`, `profile`.
   * User can be specified by either tagging them or providing their userID.
   * If no target is specified, will return information about the user instead.
   * Displays the balance of the user. Read Shinx Store for more information.
