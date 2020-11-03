@@ -123,7 +123,6 @@ Commands to automate common tasks like introductions and role management.
 
 ### Mod:
 These commands require moderative or even admin permissions to use.
-* `addrole <roleName>`: Makes a role selfassignable using `role`.
 * `ban <userTag> <reason>`: Bans the tagged user for the reason specified.
 * `bioreset <targetUser>`: Resets the target's biography.
   * Requires administrator permissions on the user.
@@ -134,12 +133,13 @@ These commands require moderative or even admin permissions to use.
 * `purge <number> <UserTag>`: Bulk deletes a number of messages.
   * Tagging a user is optional, doing this will delete the last `<number>` messages sent by that user.
   * Discord doesn't allow more than 100 messages to be deleted at once and doesn't allow messages older than 14 days to be bulk deleted.
+* `roleadd <roleName>`: Makes a role selfassignable using `role`.
+  * Aliases: `addrole`.
 * `togglechannel <channel>`: Disabled/enables commands in the specified channel.
   * Currently the channel has to be specified by either its name or ID, not a tag.
 
 ### Owner:
 These commands require ownership of the bot to use.
-* `addmoney <number> <targetTag>`: Adds money to the target.
 * `channellist <targetServerID>`: Returns a list of channels in the provided server.
   * Aliases: `channels`.
   * Unreliable, doesn't work if servers are big enough to break the character limit on this command.
@@ -148,6 +148,8 @@ These commands require ownership of the bot to use.
   * Aliases: `invites`.
 * `kill`: Shuts down the bot.
   * Aliases: `destroy`.
+* `moneyadd <number> <targetTag>`: Adds money to the target.
+  * Aliases: `addmoney`.
 * `reload <commandName>`: Reloads the provided command.
   * Currently not functional due to a restructuring in folders.
 * `restart`: Restarts the bot.
