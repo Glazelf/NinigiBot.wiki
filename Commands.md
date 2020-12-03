@@ -135,8 +135,11 @@ These commands require moderative or even admin permissions to use.
   * Discord doesn't allow more than 100 messages to be deleted at once and doesn't allow messages older than 14 days to be bulk deleted.
 * `roleadd <roleName>`: Makes a role selfassignable using `role`.
   * Aliases: `addrole`.
-* `togglechannel <channel>`: Disabled/enables commands in the specified channel.
+* `togglechannel <channel>`: Toggles whether commands can be used or not in the specified channel.
   * Currently the channel has to be specified by either its name or ID, not a tag.
+  * By default commands can be used in any channel.
+* `togglemod`: Toggles whether the bot will automatically moderate the server or not.
+  * By defaul this setting is disabled.
 
 ### Owner:
 These commands require ownership of the bot to use.
