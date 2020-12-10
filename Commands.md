@@ -39,6 +39,7 @@ Commands to automate common tasks like introductions and role management.
 * `birthday <dd-mm>`: Adds your birthday to be shown in `userinfo`.
   * Aliases: `bday`, `birth`.
 * `role <roleName>`: Adds the specified role to the user.
+  * Aliases: `rank`
   * `role help`: Returns a list of selfassignable roles.
   * `role <roleName> <targetUser>` can be used by mods to edit the target's roles.
   * If the user already has the specified role, it will be removed instead.
@@ -131,6 +132,7 @@ These commands require moderative or even admin permissions to use.
   * Time is in minutes.
   * Default time is 60 minutes if unspecified.
 * `purge <number> <UserTag>`: Bulk deletes a number of messages.
+  * Aliases: `clear`
   * Tagging a user is optional, doing this will delete the last `<number>` messages sent by that user.
   * Discord doesn't allow more than 100 messages to be deleted at once and doesn't allow messages older than 14 days to be bulk deleted.
 * `roleadd <roleName>`: Makes a role selfassignable using `role`.
