@@ -107,6 +107,8 @@ Commands to automate common tasks like introductions and role management.
     * Using this again will revert the shiny effect.
 
 ### Other:
+* `calculator <input`: Calculates stuff.
+  * Aliases: `calc`.
 * `gif <category> <target>`: Returns a gif of the specified category interacting with the target.
   * Possible categories:    
     > **Pokémon:**  
