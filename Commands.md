@@ -119,8 +119,8 @@ Commands to automate common tasks like introductions and role management.
     > Hug`  
   * Target only works for gif categories sorted under `Interactions/Emotions`.
 * `invert <targetUser>`: Returns the avatar of the target, but inverted!
-* `magicconch <question>`: Ask the Magic Conch for its wisdom.
-  * Aliases: `mc`.
+* `8ball <question>`: Ask the 8ball for its wisdom.
+  * Aliases: `magicconch`.
 * `say <message>`: Creates a quote of you saying things and returns it.
   * If bot owner, you can use this command to have the bot say anything, disabled for other users to avoid abuse.
 
