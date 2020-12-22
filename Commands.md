@@ -107,6 +107,8 @@ Commands to automate common tasks like introductions and role management.
     * Using this again will revert the shiny effect.
 
 ### Other:
+* `8ball <question>`: Ask the 8ball for its wisdom.
+  * Aliases: `magicconch`.
 * `calculator <input`: Calculates stuff.
   * Aliases: `calc`.
 * `gif <category> <target>`: Returns a gif of the specified category interacting with the target.
@@ -119,8 +121,6 @@ Commands to automate common tasks like introductions and role management.
     > Hug`  
   * Target only works for gif categories sorted under `Interactions/Emotions`.
 * `invert <targetUser>`: Returns the avatar of the target, but inverted!
-* `8ball <question>`: Ask the 8ball for its wisdom.
-  * Aliases: `magicconch`.
 * `say <message>`: Creates a quote of you saying things and returns it.
   * If bot owner, you can use this command to have the bot say anything, disabled for other users to avoid abuse.
 
