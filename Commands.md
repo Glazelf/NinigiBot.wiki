@@ -19,7 +19,8 @@ These commands return (or create) some kind of (hopefully usefull) information.
   * Aliases: `inv`, `items`.
 * `ping`: Returns a placeholder message, then edits it with the ping.
   * Aliases: `pong`.
-* `serverinfo`: Returns information about the server.
+* `roleinfo`: Returns information about the role. Provide role by either name or ID.
+* `serverinfo`: Returns information about the server. Provide server by ID. Defaults to the server the message was sent in.
   * Aliases: `server`, `guild`, `guildinfo`.
 * `starlimit`: Returns the amount of ⭐ reactions a message needs to appear on #starboard.
   * Aliases: `sl`.
