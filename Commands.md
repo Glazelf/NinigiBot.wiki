@@ -78,20 +78,11 @@ Commands to automate common tasks like introductions and role management.
 * `use <itemName>`: Uses an item from your inventory.
 
 ### Games
-* `fallguys`: Doesn't do anything (yet) without subcommands.
-  * Aliases: `fg`.
-  * `fallguys store`: Displays the current Featured shop items on PC.
-  * `fallguys store <number>`: Displays more information about Featured shop item nr. `<number>`.
 * `pokemon <pokemonName>`: Displays information about a Pokémon.
   * Aliases: `pkmn`, `pkm`.
   * `pokemon ability <abilityName>`: Displays information about an ability.
   * `pokemon item <itemName>`: Displays information about an item.
   * `pokemon move <moveName>`: Displays information about a move.
-  * Still heavily W.I.P.
-
-### Music
-* `play <link>`: Plays a Youtube link.
-* `stop`: Disconnects the bot from the voice channel.
 
 ### Shinxmon
 * `battle <target>`: Challenges the target to a battle.
