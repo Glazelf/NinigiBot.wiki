@@ -39,6 +39,10 @@ Commands to automate common tasks like introductions and role management.
   * Aliases: `bio`.
 * `birthday <dd-mm>`: Adds your birthday to be shown in `userinfo`.
   * Aliases: `bday`, `birth`.
+* `personalrole <colorHex>`: Creates/updates a custom role with the given hex.
+  * Aliases: `pr`.
+  * Requires user to be a Nitro Booster.
+  * Currently can only be used in `discord.gg/shinx` because role tags haven't been released on stable yet.
 * `role <roleName>`: Adds the specified role to the user.
   * Aliases: `rank`
   * `role help`: Returns a list of selfassignable roles.
@@ -138,6 +142,9 @@ These commands require moderative or even admin permissions to use.
 * `togglemod`: Toggles whether the bot will automatically moderate the server or not.
   * Aliases: `tm`.
   * By defaul this setting is disabled.
+* `togglepersonalroles`: Toggles if personal roles can be created and managed on this server.
+  * Aliases: `tpr`.
+  * Currently can only be used in `discord.gg/shinx` because role tags haven't been released on stable yet.
 
 ### Owner:
 These commands require ownership of the bot to use.
