@@ -126,15 +126,17 @@ These commands require moderative or even admin permissions to use.
   * Time is in minutes.
   * Default time is 60 minutes if unspecified.
 * `purge <number> <UserTag>`: Bulk deletes a number of messages.
-  * Aliases: `clear`
+  * Aliases: `clear`.
   * Tagging a user is optional, doing this will delete the last `<number>` messages sent by that user.
   * Discord doesn't allow more than 100 messages to be deleted at once and doesn't allow messages older than 14 days to be bulk deleted.
 * `roleadd <roleName>`: Makes a role selfassignable using `role`.
   * Aliases: `addrole`.
 * `togglechannel <channel>`: Toggles whether commands can be used or not in the specified channel.
+  * Aliases: `tc`.
   * Currently the channel has to be specified by either its name or ID, not a tag.
   * By default commands can be used in any channel.
 * `togglemod`: Toggles whether the bot will automatically moderate the server or not.
+  * Aliases: `tm`.
   * By defaul this setting is disabled.
 
 ### Owner:
