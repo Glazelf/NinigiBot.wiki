@@ -1,5 +1,6 @@
 ## Discord Commands:
-The following commands can be used with this bot:
+This page is a list of all commands that can be used through Ninigi, sorted by the same categories as the [file structure](https://github.com/Glazelf/NinigiBot/tree/master/commands).
+This list doesn't provide a prefix before every command but the default prefix is `?`.
 
 ### Info:
 These commands return (or create) some kind of (hopefully usefull) information.
@@ -41,7 +42,8 @@ Commands to automate common tasks like introductions and role management.
   * Aliases: `bday`, `birth`.
 * `personalrole <colorHex>`: Creates/updates a custom role with the given hex.
   * Aliases: `pr`.
-  * Requires user to be a Nitro Booster.
+  * Requires user to be a Nitro Booster or a Moderator.
+  * Can be deleted using `pr delete`.
   * Currently can only be used in `discord.gg/shinx` because role tags haven't been released on stable yet.
 * `role <roleName>`: Adds the specified role to the user.
   * Aliases: `rank`
@@ -116,7 +118,8 @@ Commands to automate common tasks like introductions and role management.
     > **Interactions:**  
     > Hug`  
   * Target only works for gif categories sorted under `Interactions/Emotions`.
-* `invert <targetUser>`: Returns the avatar of the target, but inverted!
+* `invert (<targetUser>)`: Returns the provided image but inverted in color.
+  * An image can be provided either through tagging a user, putting a userID as an argument or attaching your own image.
 * `say <message>`: Creates a quote of you saying things and returns it.
   * If bot owner, you can use this command to have the bot say anything, disabled for other users to avoid abuse.
 
