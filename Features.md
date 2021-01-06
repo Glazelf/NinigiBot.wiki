@@ -5,7 +5,7 @@ These are extra features the bot has that don't require commands.
 This bot will take pre-emptive action on people using common spam links, offensive slurs etc.
 
 ### Logging
-To enable logging, simply create the channel `#log`.
+To enable logging, use `?log <channel>`.
 * The bot can currently log:
   * Deleted messages
   * Edited messages
@@ -21,7 +21,7 @@ To enable logging, simply create the channel `#log`.
 * Every saturday, a lottery will be held for all members who own a Lottery Ticket, these can be bought from the shop.
 
 ### Starboard
-To enable the starboard, simply create the channel `#starboard`.
+To enable the starboard, use `?starboard <channel>`
 * The bot will post messages here that gain a certain amount of ⭐ reactions.
   * To check the required amount, you can use the command `starlimit`.
 
