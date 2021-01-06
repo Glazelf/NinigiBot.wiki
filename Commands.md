@@ -129,13 +129,19 @@ These commands require moderative or even admin permissions to use.
 * `bioreset <targetUser>`: Resets the target's biography.
   * Requires administrator permissions on the user.
 * `kick <userTag> <reason>`: Kicks the tagged user for the reason specified.
+* `log <channel>`: Starts logging events into the assigned channel.
+  * Replace `<channel>` with `disable` to remove logging.
 * `mute <UserTag> <time>`: Mutes the target for an amount of time.
   * Time is in minutes.
   * Default time is 60 minutes if unspecified.
+* `prefix <prefix>`: Sets a new prefix for this server.
+  * Replace `<prefix>` with `reset` to reset to default prefix.
 * `purge <number> <UserTag>`: Bulk deletes a number of messages.
   * Aliases: `clear`.
   * Tagging a user is optional, doing this will delete the last `<number>` messages sent by that user.
   * Discord doesn't allow more than 100 messages to be deleted at once and doesn't allow messages older than 14 days to be bulk deleted.
+* `starboard <channel>`: Makes that channel into a starboard, posting starred messages there.
+  * Replace `<channel>` with `disable` to remove current starboard.
 * `roleadd <roleName>`: Makes a role selfassignable using `role`.
   * Aliases: `addrole`.
 * `togglechannel <channel>`: Toggles whether commands can be used or not in the specified channel.
