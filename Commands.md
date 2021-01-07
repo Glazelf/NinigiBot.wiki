@@ -4,7 +4,7 @@ This list doesn't provide a prefix before every command but the default prefix i
 `<text>` refers to a variable. For example `<user>` would mean you need to refer to a user there, either by tag or by ID.  
 `(text)` refers to an optional argument.  
 
-Commands| Description
+Category| Description
 --- | --- 
 [Info](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Info) | Get useful information!
 [Auto](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Auto) | Automate tedious tasks like role management!
