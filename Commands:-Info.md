@@ -1,5 +1,5 @@
 These commands return (or create) some kind of (hopefully usefull) information.
-* `avatar <targetUser>`: Returns the avatar of the targeted user.
+* `avatar (<targetUser>)`: Returns the avatar of the targeted user.
   * Aliases: `avi`, `pfp`.
   * You can either tag the target or provide their userID.
 * `botinfo`: Returns information about the bot.
@@ -15,15 +15,13 @@ These commands return (or create) some kind of (hopefully usefull) information.
   * Aliases: `inv`, `items`.
 * `ping`: Returns a placeholder message, then edits it with the ping.
   * Aliases: `pong`.
-* `roleinfo`: Returns information about the role. Provide role by either name or ID.
-* `serverinfo`: Returns information about the server. Provide server by ID. Defaults to the server the message was sent in.
+* `roleinfo <role>`: Returns information about the role. Provide role by either name or ID. Purposely doesn't work by pinging a role.
+* `serverinfo (<server>)`: Returns information about the server. Provide server by ID. Defaults to the server the message was sent in.
   * Aliases: `server`, `guild`, `guildinfo`.
-* `starlimit`: Returns the amount of ⭐ reactions a message needs to appear on #starboard.
-  * Aliases: `sl`.
 * `sysbot`: Returns online checks about the various sysbots in the home server.
   * Aliases: `sb`.
   * Only works in the home server, as this is the only server that has these sysbots.
-* `userinfo <targetUser>`: Returns information about the target user.
+* `userinfo (<targetUser>)`: Returns information about the target user.
   * Aliases: `user`, `profile`.
   * User can be specified by either tagging them or providing their userID.
   * If no target is specified, will return information about the user instead.
