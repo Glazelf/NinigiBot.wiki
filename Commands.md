@@ -35,7 +35,7 @@ These commands return (or create) some kind of (hopefully usefull) information.
   * Displays the balance of the user. Read Shinx Store for more information.
 
 ### Auto:
-Commands to automate common tasks like introductions and role management.
+These commands help to automate common tasks like introductions and role management.
 * `biography <text>`: Creates a biography that will be shown in `userinfo`.
   * Aliases: `bio`.
 * `birthday <dd-mm>`: Adds your birthday to be shown in `userinfo`.
@@ -60,6 +60,7 @@ Commands to automate common tasks like introductions and role management.
     * `123412341234`
 
 ### Money:
+These commands manage Ninigi's currency or interact with it.
 * `balance <targetUser>`: Shows the balance of the specified user.
   * Aliases: `bal`, `money`.
   * If no user is specified, it defaults to yourself.
