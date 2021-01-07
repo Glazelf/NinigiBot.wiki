@@ -85,6 +85,7 @@ These commands manage Ninigi's currency or interact with it.
 * `use <itemName>`: Uses an item from your inventory.
 
 ### Games
+These commands display information about or otherwise interact with outside games.
 * `pokemon <pokemonName>`: Displays information about a Pokémon.
   * Aliases: `pkmn`, `pkm`.
   * `pokemon ability <abilityName>`: Displays information about an ability.
