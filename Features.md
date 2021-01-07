@@ -2,7 +2,8 @@
 These are extra features the bot has that don't require commands.
 
 ### Audomod
-This bot will take pre-emptive action on people using common spam links, offensive slurs etc.
+This feature can be toggled using `?togglemod`.
+Ninigi will take pre-emptive action on people using common spam links, offensive slurs etc.
 
 ### Logging
 To enable logging, use `?log <channel>`.
