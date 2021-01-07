@@ -128,7 +128,7 @@ These commands don't fall under other categories and but also don't necessarily 
   * If bot owner, you can use this command to have the bot say anything, disabled for other users to avoid abuse.
 
 ### Mod:
-These commands require moderative or even admin permissions to use.
+These commands help moderate or manage your server but require moderative or even admin permissions to use.
 * `ban <userTag> <reason>`: Bans the tagged user for the reason specified.
 * `bioreset <targetUser>`: Resets the target's biography.
   * Requires administrator permissions on the user.
