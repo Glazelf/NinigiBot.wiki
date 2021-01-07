@@ -1,0 +1,18 @@
+These commands don't fall under other categories and but also don't necessarily require specific permissions on the user.
+* `8ball <question>`: Ask the 8ball for its wisdom.
+  * Aliases: `magicconch`.
+* `calculator <input`: Calculates stuff.
+  * Aliases: `calc`.
+* `gif <category> <target>`: Returns a gif of the specified category interacting with the target.
+  * Possible categories:    
+    > **Pokémon:**  
+    > Squirtle, Jigglypuff, Slowpoke, Flareon, Snorlax, Mewtwo, Mew, Wooper, Espeon, Scizor, Heracross, Celebi, Torchic, Lotad, Turtwig, Chimchar, Piplup, Shinx, Pachirisu, Gible, Glaceon, Gliscor, Gallade, Azelf, Oshawott, Maractus, Zweilous, Reshiram, Lurantis, Dracovish  
+    > **Not Pokémon:**  
+    > Dango, Jojo, Stitch, Kuzco  
+    > **Interactions:**  
+    > Hug`  
+  * Target only works for gif categories sorted under `Interactions/Emotions`.
+* `invert (<targetUser>)`: Returns the provided image but inverted in color.
+  * An image can be provided either through tagging a user, putting a userID as an argument or attaching your own image.
+* `say <message>`: Creates a quote of you saying things and returns it.
+  * If bot owner, you can use this command to have the bot say anything, disabled for other users to avoid abuse.
