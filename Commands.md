@@ -6,11 +6,11 @@ This list doesn't provide a prefix before every command but the default prefix i
 
 Category| Description
 --- | --- 
-[Info](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Info) | Get useful information!
-[Auto](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Auto) | Automate tedious tasks like role management!
-[Money](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Money) | Manage Ninigi's built-in currency system!
-[Games](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Games) | Participate on minigames like coinflip anytime!
+[Info](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Info) | Get information!
+[Auto](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Auto) | Automate tasks like role management!
+[Money](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Money) | Manage the currency system!
+[Games](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Games) | View other game info like Pokémon!
 [Shinxmon](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Shinxmon) | Play with your own Shinx!
-[Mod](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Mod) | Useful commands for moderators!
-[Owner](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Ower) | Manage Ninigi on your server!
-[Other](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Other) | The rest of commands are here!
+[Mod](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Mod) | Commands for moderators!
+[Owner](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Ower) | Bot owner exclusive!
+[Other](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Other) | Other commands!
