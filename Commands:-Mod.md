@@ -14,6 +14,10 @@ These commands help moderate or manage your server but require moderative or eve
   * Aliases: `clear`.
   * Tagging a user will delete the last `<number>` messages sent by that user.
   * Discord doesn't allow more than 100 messages to be deleted at once and doesn't allow messages older than 14 days to be bulk deleted.
+* `?slowmode (<number>)`: Changes the slowmode in the current channel to the number provided in seconds.
+  * Aliases: `slow`.
+  * Providing no number or 0 removes the slowmode.
+  * Max slowmode is 21600 seconds or 6 hours.
 * `?starboard (<channel>)`: Makes that channel into a starboard, posting starred messages there.
   * Replace `<channel>` with `disable` to remove current starboard.
 * `?roleadd <roleName>`: Makes a role selfassignable using `role`.
