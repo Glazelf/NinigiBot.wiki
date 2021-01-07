@@ -1,0 +1,30 @@
+These commands help moderate or manage your server but require moderative or even admin permissions to use.
+* `ban <userTag> <reason>`: Bans the tagged user for the reason specified.
+* `bioreset <targetUser>`: Resets the target's biography.
+  * Requires administrator permissions on the user.
+* `kick <userTag> <reason>`: Kicks the tagged user for the reason specified.
+* `log <channel>`: Starts logging events into the assigned channel.
+  * Replace `<channel>` with `disable` to remove logging.
+* `mute <UserTag> <time>`: Mutes the target for an amount of time.
+  * Time is in minutes.
+  * Default time is 60 minutes if unspecified.
+* `prefix <prefix>`: Sets a new prefix for this server.
+  * Replace `<prefix>` with `reset` to reset to default prefix.
+* `purge <number> <UserTag>`: Bulk deletes a number of messages.
+  * Aliases: `clear`.
+  * Tagging a user is optional, doing this will delete the last `<number>` messages sent by that user.
+  * Discord doesn't allow more than 100 messages to be deleted at once and doesn't allow messages older than 14 days to be bulk deleted.
+* `starboard <channel>`: Makes that channel into a starboard, posting starred messages there.
+  * Replace `<channel>` with `disable` to remove current starboard.
+* `roleadd <roleName>`: Makes a role selfassignable using `role`.
+  * Aliases: `addrole`.
+* `togglechannel <channel>`: Toggles whether commands can be used or not in the specified channel.
+  * Aliases: `tc`.
+  * Currently the channel has to be specified by either its name or ID, not a tag.
+  * By default commands can be used in any channel.
+* `togglemod`: Toggles whether the bot will automatically moderate the server or not.
+  * Aliases: `tm`.
+  * By defaul this setting is disabled.
+* `togglepersonalroles`: Toggles if personal roles can be created and managed on this server.
+  * Aliases: `tpr`.
+  * Currently can only be used in `discord.gg/shinx` because role tags haven't been released on stable yet.
