@@ -1,8 +1,8 @@
 ## Discord Commands:
 This page is a list of all commands that can be used through Ninigi, sorted by the same categories as the [file structure](https://github.com/Glazelf/NinigiBot/tree/master/commands).
-This list doesn't provide a prefix before every command but the default prefix is `?`.
-`<text>` refers to a variable. For example `<user>` would mean you need to refer to a user there, either by tag or by ID.
-`(text)` refers to an optional argument.
+This list doesn't provide a prefix before every command but the default prefix is `?`.  
+`<text>` refers to a variable. For example `<user>` would mean you need to refer to a user there, either by tag or by ID.  
+`(text)` refers to an optional argument.  
 
 ### [Info](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Info):
 These commands return (or create) some kind of (hopefully usefull) information.
