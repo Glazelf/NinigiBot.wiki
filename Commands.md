@@ -93,6 +93,7 @@ These commands display information about or otherwise interact with outside game
   * `pokemon move <moveName>`: Displays information about a move.
 
 ### Shinxmon
+These commands are for raising your own Shinx, check the [Shinxmon page](https://github.com/Glazelf/NinigiBot/wiki/Shinxmon) for more info.
 * `battle <target>`: Challenges the target to a battle.
 * `shinx`: Interacts with your Shinx!
   * `shinx data`: Displays your Shinx's summary.
