@@ -13,10 +13,10 @@ These commands help to automate common tasks like introductions and role managem
 ### [Money](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Money):
 These commands manage Ninigi's currency or interact with it.
 
-### [Games](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Games)
+### [Games](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Games):
 These commands display information about or otherwise interact with outside games.
 
-### [Shinxmon](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Shinxmon)
+### [Shinxmon](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Shinxmon):
 These commands are for raising your own Shinx, check the [Shinxmon page](https://github.com/Glazelf/NinigiBot/wiki/Shinxmon) for more info.
 
 ### [Other](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Other):
