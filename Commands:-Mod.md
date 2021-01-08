@@ -32,3 +32,6 @@ These commands help moderate or manage your server but require moderative or eve
 * `?togglepersonalroles`: Toggles if personal roles can be created and managed on this server.
   * Aliases: `tpr`.
   * Currently can only be used in `discord.gg/shinx` because role tags haven't been released on stable yet.
+* `?vctextchannel (<channel>)`: Toggles a text channel to be only available while users are in a voice chat.
+  * Aliases: `vtc`, `voicetext`, `vcchannel`.
+  * While in voice chat, permissions are *granted* to the user, meaning you should *deny* them by default through roles.
