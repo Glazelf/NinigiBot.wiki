@@ -9,7 +9,7 @@ Category | Description
 [Info](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Info)         | Get information!
 [Auto](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Auto)         | Automate tasks like role management!
 [Money](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Money)       | Manage the currency system!
-[Games](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Games)       | View other game info like Pokémon!
+[API](https://github.com/Glazelf/NinigiBot/wiki/Commands:-API)           | Commands using outside APIs like [PokeAPI](https://pokeapi.co/)!
 [Shinxmon](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Shinxmon) | Play with your own Shinx!
 [Mod](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Mod)           | Commands for moderators!
 [Owner](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Ower)        | Bot owner exclusive!
