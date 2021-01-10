@@ -18,9 +18,6 @@ These commands return (or create) some kind of (hopefully usefull) information.
 * `?roleinfo <role>`: Returns information about the role. Provide role by either name or ID. Purposely doesn't work by pinging a role.
 * `?serverinfo (<server>)`: Returns information about the server. Provide server by ID. Defaults to the server the message was sent in.
   * Aliases: `server`, `guild`, `guildinfo`.
-* `?sysbot`: Returns online checks about the various sysbots in the home server.
-  * Aliases: `sb`.
-  * Only works in the home server, as this is the only server that has these sysbots.
 * `?userinfo (<targetUser>)`: Returns information about the target user.
   * Aliases: `user`, `profile`.
   * User can be specified by either tagging them or providing their userID.
