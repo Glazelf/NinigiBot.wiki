@@ -6,6 +6,7 @@
   * [Games](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Games)
   * [Shinxmon](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Shinxmon)
   * [Other](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Other)
+  * [SAC](https://github.com/Glazelf/NinigiBot/wiki/Commands:-SAC)
   * [Mod](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Mod)
   * [Owner](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Owner)
 * [Features](https://github.com/Glazelf/NinigiBot/wiki/Features)
