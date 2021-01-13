@@ -16,8 +16,9 @@ These commands return (or create) some kind of (hopefully usefull) information.
 * `?ping`: Returns a placeholder message, then edits it with the ping.
   * Aliases: `pong`.
 * `?roleinfo <role>`: Returns information about the role. Provide role by either name or ID. Purposely doesn't work by pinging a role.
-* `?serverinfo (<server>)`: Returns information about the server. Provide server by ID. Defaults to the server the message was sent in.
+* `?serverinfo (<server>)`: Returns information about the server.
   * Aliases: `server`, `guild`, `guildinfo`.
+  * A server ID can be provided if you want to see the info of a different server. Note however that Ninigi also has to be in that server and that it has to be on the same shard.
 * `?userinfo (<targetUser>)`: Returns information about the target user.
   * Aliases: `user`, `profile`.
   * User can be specified by either tagging them or providing their userID.
