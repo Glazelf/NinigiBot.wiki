@@ -1,7 +1,7 @@
 These commands don't fall under other categories and but also don't necessarily require specific permissions on the user.
 * `?8ball <question>`: Ask the 8ball for its wisdom.
   * Aliases: `magicconch`.
-* `?calculator <input`: Calculates stuff.
+* `?calculator <input>`: Calculates stuff.
   * Aliases: `calc`.
 * `?gif <category> <target>`: Returns a gif of the specified category interacting with the target.
   * Possible categories:    
