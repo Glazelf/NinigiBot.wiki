@@ -15,5 +15,7 @@ These commands don't fall under other categories and but also don't necessarily 
 * `?invert (<targetUser>)`: Returns the provided image but inverted in color.
 <!--Currently disabled due to memory issue-->
 <!--  * An image can be provided either through tagging a user, putting a userID as an argument or attaching your own image.-->
+* `?rng <lowNumber> <highNumber>`: Generates a random number between the two provided numbers (inclusive).
+  * Aliases: `random`, `number`.
 * `?say <message>`: Creates a quote of you saying things and returns it.
   * If bot owner, you can use this command to have the bot say anything, disabled for other users to avoid abuse.
