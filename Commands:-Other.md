@@ -21,4 +21,4 @@ These commands don't fall under other categories and but also don't necessarily 
   * If bot owner, you can use this command to have the bot say anything, disabled for other users to avoid abuse.
 * `?tohex <number>`: Converts a decimal number to hexadecimal.
   * Aliases: `todecimal`.
-  * `todecimal` can be used to convert from hexadecimal to decimal.
+  * `?todecimal` can be used to convert from hexadecimal to decimal.
