@@ -1,5 +1,6 @@
 These commands help moderate or manage your server but require moderative or even admin permissions to use.
 * `?ban <userTag> (<reason>)`: Bans the tagged user for the reason specified.
+  * <userTag> can be replaced by a user ID. This way can also ban people not in the server.
 * `?bioreset <targetUser>`: Resets the target's biography.
   * Requires administrator permissions on the user.
 * `?kick <userTag> (<reason>)`: Kicks the tagged user for the reason specified.
