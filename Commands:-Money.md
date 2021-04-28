@@ -10,7 +10,7 @@ These commands manage Ninigi's currency or interact with it.
   * Aliases: `lb`.
   * `leaderboard global`: Displays the top 10 users who have the most money across all servers.
 * `?roulette`: Starts a roulette minigame, where you bet money on slots. Payout is 36x the money you invested on that slot. The game will keep restarting automatically untill noone places a bet for 10 seconds.
-  * `bet <amount>, <slots>`: Bets the specified amount of money on every specified number.
+  * `?bet <amount>, <slots>`: Bets the specified amount of money on every specified number.
     * Example: `bet 10, 1-4 6 9`. This will bet 10 money on slots 1, 2, 3, 4, 6 and 9.
     * Only works when a roulette is ongoing.
     * You will need the amount you specified multiplied by the amount of slots you specified, not just the amount you specified unless you bet on only one number.
