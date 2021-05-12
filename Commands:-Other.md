@@ -12,6 +12,7 @@ These commands don't fall under other categories and but also don't necessarily 
     > **Interactions:**  
     > Hug  
   * Target only works for gif categories sorted under `Interactions/Emotions`.
+* `?hexcolor <hex>`: Returns an image in the color of the hex you provided.
 * `?invert (<targetUser>)`: Returns the provided image but inverted in color.
 <!--Currently disabled due to memory issue-->
 <!--  * An image can be provided either through tagging a user, putting a userID as an argument or attaching your own image.-->
