@@ -1,6 +1,4 @@
 These commands help to automate common tasks like introductions and role management.
-* `?biography <text>`: Creates a biography that will be shown in `userinfo`.
-  * Aliases: `bio`.
 * `?birthday <dd-mm>`: Adds your birthday to be shown in `userinfo`.
   * Aliases: `bday`, `birth`.
 * `?personalrole <colorHex>`: Creates/updates a custom role with the given hex.
