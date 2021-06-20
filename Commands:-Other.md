@@ -16,6 +16,9 @@ These commands don't fall under other categories and but also don't necessarily 
 * `?invert (<targetUser>)`: Returns the provided image but inverted in color.
 <!--Currently disabled due to memory issue-->
 <!--  * An image can be provided either through tagging a user, putting a userID as an argument or attaching your own image.-->
+* `?owoify <input>`: OwOifies text. Forgive me, father.
+  * Aliases: `owo`, `uwuify`, `uwu`, `uvuify`, `uvu`.
+  * The emoji you use in your command decides the severity in which your text will be owoified. With `owo` being the least and `uvu` being the most severe.
 * `?rng <lowNumber> <highNumber>`: Generates a random number between the two provided numbers (inclusive).
   * Aliases: `random`, `number`.
 * `?say <message>`: Creates a quote of you saying things and returns it.
