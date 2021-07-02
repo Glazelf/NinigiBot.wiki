@@ -21,6 +21,8 @@ These commands help moderate or manage your server but require moderative or eve
   * Replace `<channel>` with `disable` to remove current starboard.
 * `?roleadd <roleName>`: Makes a role selfassignable using `role`.
   * Aliases: `addrole`.
+  * ";" can be used to add a description.
+  * Example: `?roleadd Minecraft; Unlocks Minecraft-related channels!`
 * `?togglechannel <channel>`: Toggles whether commands can be used or not in the specified channel.
   * Aliases: `tc`.
   * Currently the channel has to be specified by either its name or ID, not a tag.
