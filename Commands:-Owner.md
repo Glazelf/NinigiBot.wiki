@@ -8,4 +8,3 @@ These commands require ownership of the bot to use.
   * Currently not functional due to a restructuring in folders.
 * `?restart`: Restarts the bot.
   * Currently not functional.
-* `?starlimit <number>`: Changes the star limit globally.
