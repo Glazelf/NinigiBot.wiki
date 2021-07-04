@@ -19,6 +19,8 @@ These commands help moderate or manage your server but require moderative or eve
   * The maximum slowmode is 21600 seconds or 6 hours.
 * `?starboard (<channel>)`: Makes that channel into a starboard, posting starred messages there.
   * Replace `<channel>` with `disable` to remove current starboard.
+* `?starlimit <number>`: Changes the amount of stars necessary for a message to appear on starboard.
+  * Requires `Manage Channels` permission.
 * `?roleadd <roleName>`: Makes a role selfassignable using `role`.
   * Aliases: `addrole`.
   * ";" can be used to add a description.
