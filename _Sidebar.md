@@ -7,7 +7,7 @@
   * [API](https://github.com/Glazelf/NinigiBot/wiki/Commands:-API)
   * [Other](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Other)
   * [Mod](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Mod)
-  * [SAC](https://github.com/Glazelf/NinigiBot/wiki/Commands:-SAC)
+  * [Exclusive](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Exclusive)
   * [Owner](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Owner)
 * [Features](https://github.com/Glazelf/NinigiBot/wiki/Features)
 * [Shinxmon](https://github.com/Glazelf/NinigiBot/wiki/Shinxmon)
