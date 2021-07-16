@@ -1,4 +1,4 @@
-These commands are only usable in the [Shinx Appreciation Club](https://discord.gg/shinx)!  
+These commands are only usable in specific Discords. Most of them are only usable in [Shinx Appreciation Club](https://discord.gg/2gkybyu)!  
 [<img src="https://canary.discordapp.com/api/guilds/549214833858576395/widget.png?style=banner2">](https://discord.gg/2gkybyu)
 
 * `?rule <ruleNumber`: Displays that number of the rules.
