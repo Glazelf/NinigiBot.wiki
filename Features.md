@@ -7,14 +7,6 @@ Ninigi will take pre-emptive action on people using common spam links, offensive
 
 ### Logging
 To enable logging, use `?log <channel>`.
-* The bot can currently log:
-  * Deleted messages
-  * Edited messages
-  * Nickname changes
-  * Members joining
-  * Members leaving
-  * Kicked members
-  * Banned users
 
 ### Money
 * Money can be automatically obtained from talking, max 1 per minute.
