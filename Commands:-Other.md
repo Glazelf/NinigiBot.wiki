@@ -4,6 +4,7 @@ These commands don't fall under other categories and but also don't necessarily 
 * `?calculator <input>`: Calculates stuff.
   * Aliases: `calc`.
 * `?hexcolor <hex>`: Returns an image in the color of the hex you provided.
+* `?minesweeper`: Generates a minesweeper board for you to play.
 * `?owoify <input>`: OwOifies text. Forgive me, father.
   * Aliases: `owo`, `uwuify`, `uwu`, `uvuify`, `uvu`.
   * The emoji you use in your command decides the severity in which your text will be owoified. With `owo` being the least and `uvu` being the most severe.
