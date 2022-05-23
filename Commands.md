@@ -10,5 +10,3 @@ Category | Description
 [Shinxmon](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Shinxmon)  | Play with your own Shinx!
 [Other](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Other)        | Other commands!
 [Mod](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Mod)            | Commands for moderators!
-[Exclusive](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Exclusive)| Only usable in specific servers!
-[Owner](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Ower)         | Bot owner exclusive!
