@@ -2,11 +2,11 @@
 These are extra features the bot has that don't require commands.
 
 ### Audomod
-This feature can be toggled using `?togglemod`.
+This feature can be toggled using `/togglemod`.
 Ninigi will take pre-emptive action on people using common spam links, offensive slurs etc.
 
 ### Logging
-To enable logging, use `?log <channel>`.
+To enable logging, use `/log`.
 
 ### Money
 * Money can be automatically obtained from talking, max 1 per minute.
@@ -14,7 +14,6 @@ To enable logging, use `?log <channel>`.
 * Every saturday, a lottery will be held for all members who own a Lottery Ticket, these can be bought from the shop.
 
 ### Starboard
-To enable the starboard, use `?starboard <channel>`
+To enable the starboard, use `/starboard`
 * The bot will post messages here that gain a certain amount of ⭐ reactions.
-  * To check the required amount, you can use the command `starlimit`.
 
