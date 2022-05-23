@@ -2,25 +2,25 @@
 
 ## Shinxmon 
 
-This feature allows each user to have his own Shinx, working similarly to Digimon games with a more Pokemon like combat. The only requirement need to get Shinx is to use `?shinx` at any point. This Wiki explains everything needed to understand his behaviour.
+This feature allows each user to have his own Shinx, working similarly to Digimon games with a more Pokemon like combat. The only requirement need to get Shinx is to use `/shinx` at any point. This Wiki explains everything needed to understand his behaviour.
 
 ### Taking care of Shinx
-Shinx is your new pet and as his owner you have to take care of him. You can check out his status at any time using `?shinx data`.  
+Shinx is your new pet and as his owner you have to take care of him. You can check out his status at any time using `/shinx data`.  
 
 <a href="url"><img src="https://i.imgur.com/hRHH2LI.png" height="252" width="368" ></br></a>
 
-1. Nickname: You can change it as you wish using `?shinx nick <nickname>` and change it to a nickname with a limit of 10 characters.
+1. Nickname: You can change it as you wish using `/shinx nick` and change it to a nickname with a limit of 10 characters.
 2. Owner: It displays your nickname.
-3. Belly: The less, the more hungry Shinx is. You can increase it using `?shinx feed <food>`. Make sure you have bought food! You can see the food available by using the command `?shop food`.
-4. Sleep: The less, the more tired Shinx is. When it reaches 0, he will automatically go to sleep and wake up after 4 hours. You force sleep or wake him up at any time by using the command `?shinx tap`.
-5. Friendship: How much Shinx likes you. You can increase it by using `?shinx play`. That will drain some sleep and belly. Be careful, using this command with low energy may not be good for him!
+3. Belly: The less, the more hungry Shinx is. You can increase it using `/shinx feed`. Make sure you have bought food! You can see the food available by using the command `/shop food`.
+4. Sleep: The less, the more tired Shinx is. When it reaches 0, he will automatically go to sleep and wake up after 4 hours. You force sleep or wake him up at any time by using the command `/shinx tap`.
+5. Friendship: How much Shinx likes you. You can increase it by using `/shinx play`. That will drain some sleep and belly. Be careful, using this command with low energy may not be good for him!
 6. The time you met Shinx. 
 7. The Item Shinx is holding. Only useful for battles.
 8. Shinx level. The higher it is, the better he will perform on battles.
 9. It will appear if Shinx is sleeping. During sleep, Shinx will not obey other commands until he wakes up!
 
 ### Talking with Shinx
-Whenever you are bored, you can type `?shinx` in order to talk with Shinx. Who knows what will he say? 
+Whenever you are bored, you can type `/shinx` in order to talk with Shinx. Who knows what will he say? 
 
 <a href="url"><img src="https://i.imgur.com/bmnSTYY.png" height="252" width="368" ></br></a> 
 
@@ -30,14 +30,14 @@ Shinx performance in battle is determined by how much you take care of him. The 
 
 <a href="url"><img src="https://i.imgur.com/ZDBNfIa.png" height="252" width="368" ></br></a> 
   
-You can find on the shop the equipment you can buy by using `?shop equipment`. There each item comes with a description of their effects. We will cover here the ones that seem less obvious.
+You can find on the shop the equipment you can buy by using `/shop equipment`. There each item comes with a description of their effects. We will cover here the ones that seem less obvious.
 * Regeneration: it reduces some damage percentage each turn
 * Guard: it protects from a deathblow once.
 * Geass: you enter geass mode on turn one.
-When you purchase your item, it will permanently be associated to your inventory. You can see all your equipment by using `?show equipment`. When you know what to equip, use `?shinx equip <equipment>`. Now Shinx will use that item on battle!
+When you purchase your item, it will permanently be associated to your inventory. You can see all your equipment by using `/inventory`. When you know what to equip, use `/shinx equip`. Now Shinx will use that item on battle!
 
 ### The combat
-You can challenge someone to a battle by using `?battle <target>`. If the opponent accepts, the battle will start. By doing so, both Shinxes will start an automatic turn based battle, in which damage works like Super Smash Bros series. 
+You can challenge someone to a battle by using `/battle`. If the opponent accepts, the battle will start. By doing so, both Shinxes will start an automatic turn based battle, in which damage works like Super Smash Bros series. 
 
 <a href="url"><img src="https://i.imgur.com/donvfoU.png" height="252" width="368" ></br></a>  
  
@@ -77,7 +77,7 @@ When the battle has ended up, Shinx affinity will have increased or decreased de
 ### Other features
 #### Changing the trainers gender  
 
-By default, you will look like Dawn. However, you can change this at any time by using the command `?shinx gender`. That way you can look like Lucas too!
+By default, you will look like Dawn. However, you can change this at any time by using the command `/shinx gender`. That way you can look like Lucas too!
 
 <a href="url"><img src="https://i.imgur.com/UhE4es1.png" height="191" width="368" ></br></a>  
  
