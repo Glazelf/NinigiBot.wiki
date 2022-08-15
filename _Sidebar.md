@@ -4,6 +4,7 @@
   * [Auto](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Auto)
   * [Money](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Money)
   * [Shinxgochi](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Shinxgochi)
+  * [Shop](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Shop)
   * [API](https://github.com/Glazelf/NinigiBot/wiki/Commands:-API)
   * [Other](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Other)
   * [Mod](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Mod)
