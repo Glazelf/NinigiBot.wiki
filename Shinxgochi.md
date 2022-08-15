@@ -1,8 +1,6 @@
-## Shinxgochi 
-
 This feature allows each user to have his own Shinx, working similarly to Digimon games with a more Pokemon like combat. The only requirement need to get Shinx is to use `/shinx` at any point. This Wiki explains everything needed to understand his behaviour.
 
-### Taking care of Shinx
+# Taking care of Shinx
 Shinx is your new pet and as his owner you have to take care of him. You can check out his status at any time using `/shinx data`.  
 
 <a href="url"><img src="https://imgur.com/Xuk6zUn.png" height="252" width="480" ></br></a>
@@ -17,7 +15,7 @@ Whenever you are bored, you can type `/shinx park` in order to talk with Shinx. 
 
 <a href="url"><img src="https://i.imgur.com/bmnSTYY.png" height="252" width="368" ></br></a> 
 
-### The combat
+# The combat
 You can challenge someone to a battle by using `/battle`. If the opponent accepts, the battle will start. By doing so, both Shinxes will start an automatic turn based battle, in which damage works like Super Smash Bros series. 
 
 <a href="url"><img src="https://i.imgur.com/donvfoU.png" height="252" width="368" ></br></a>  
@@ -26,12 +24,12 @@ You can challenge someone to a battle by using `/battle`. If the opponent accept
 2. This will appear if Shinx is on geass mode
 3. The HP. It will be green when if below 50%, yellow between 50% and 75%, red between 75% and 100%, orange between 100% and 200% and finally purple if greater than 200%. As said before, it should not be confused with the main games HP, it works like Smash games. The greater it is, the more likely you are to die from enemies attacks.
 
-#### How moves work
+## How moves work
 During combat, Shinx will act on his own and select a random move from battle. The only way you can make sure he uses more powerful moves is by raising his level. Thats actually the only thing level does.
 
 Each move has two kind of power. The first one determines how much HP the enemy gains. The second one, increases the chance of deathblow. The higher the level, the better will perform the moves on these aspects.
 
-#### Geass mode
+## Geass mode
 
 <a href="url"><img src="https://i.imgur.com/bp6QGbw.png" height="252" width="368" ></br></a>  
 
@@ -39,14 +37,14 @@ This strange and random phenomenon occurs when the friendship between a Shinx an
 
 This on stats means a greater chance of deathblow, added to the other buffs Shinx has at that moment. Geass mode can be activated multiple times on battle.
 
-#### Leveling up 
+## Leveling up 
 
 The experience gained by Shinx works with the same formula as it did on the fourth generation of Pokemon games. However, here when losing a battle, instead of gaining no experience at all, you gain the half of it.
 
 When Shinx levels up, apart from boosting his chances of using better moves, he may get unique trophies for the trainer by this method.
 
-### Other features
-#### Changing the trainers gender  
+# Other features
+## Changing the trainers gender  
 
 By default, you will look like Dawn. However, you can change this at any time by using the command `/shinx gender`. That way you can look like Lucas too!
 
