@@ -3,7 +3,7 @@
   * [Info](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Info)
   * [Auto](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Auto)
   * [Money](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Money)
-  * [Shinxmon](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Shinxmon)
+  * [Shinxgochi](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Shinxgochi)
   * [API](https://github.com/Glazelf/NinigiBot/wiki/Commands:-API)
   * [Other](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Other)
   * [Mod](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Mod)
