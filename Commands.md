@@ -6,7 +6,8 @@ Category | Description
 [Info](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Info)          | Get information!
 [Auto](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Auto)          | Automate tasks like role management!
 [Money](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Money)        | Manage the currency system!
-[Shinxmon](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Shinxmon)  | Play with your own Shinx!
+[Shinxgochi](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Shinxgochi)  | Play with your own Shinx!
+[Shop](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Shop)  | Buy Trophies in the Shop!
 [API](https://github.com/Glazelf/NinigiBot/wiki/Commands:-API)            | Commands using outside APIs!
 [Other](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Other)        | Other commands!
 [Mod](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Mod)            | Commands for moderators!
