@@ -2,12 +2,14 @@ These commands are for raising your own Shinx, check the [Shinxmon page](https:/
 * `/battle`: Challenges the target to a battle.
 * `/shinx`: Interacts with your Shinx!
   * `shinx data`: Displays your Shinx's summary.
-  * `shinx equip`: Equips an item from your inventory to Shinx.
-  * `shinx feed`: Feeds Shinx some food.
-  * `shinx gender`: Changes your character's gender.
-  * `shinx nick`: Changes Shinx's nickname.
+  * `shinx feed`: Feeds Shinx some food. 
+    * Until full or user food runs out.
+  * `shinx changenick`: Changes Shinx's nickname.
   * `shinx play`: Take Shinx outside to play.
-  * `shinx tap`: Tell Shinx to take a nap.
+  * `shinx tap`: Tap Shinx in the head.
+  * `shinx park`: visit the National Park with Shinx.
+  * `shinx release`: Releases and resets your Shinx
+    * This command cannot be undone.
   * `shinx shiny`: Makes your Shinx shiny.
-    * Requires a Shiny Charm key item.
+    * Requires to have the Shiny Charm trophy.
     * Using this again will revert the shiny effect.
