@@ -9,3 +9,4 @@
   * [Mod](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Mod)
 * [Features](https://github.com/Glazelf/NinigiBot/wiki/Features)
 * [Shinxmon](https://github.com/Glazelf/NinigiBot/wiki/Shinxmon)
+* [Trophy System](https://github.com/Glazelf/NinigiBot/wiki/Trophies)
