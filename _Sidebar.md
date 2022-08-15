@@ -8,5 +8,5 @@
   * [Other](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Other)
   * [Mod](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Mod)
 * [Features](https://github.com/Glazelf/NinigiBot/wiki/Features)
-* [Shinxgochi](https://github.com/Glazelf/NinigiBot/wiki/Shinxmon)
+* [Shinxgochi](https://github.com/Glazelf/NinigiBot/wiki/Shinxgochi)
 * [Trophy System](https://github.com/Glazelf/NinigiBot/wiki/Trophies)
