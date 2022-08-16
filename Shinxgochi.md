@@ -1,3 +1,6 @@
+
+<a href="url"><img src="https://imgur.com/Dk3mnUn.png" height="160" width="380" ></br></a>
+
 This feature allows each user to have his own Shinx, working similarly to Digimon games with a more Pokemon like combat. The only requirement need to get Shinx is to use `/shinx` at any point. This Wiki explains everything needed to understand his behaviour.
 
 This section explains the overall underlying mechanics and it is not intended to cover all the available commands extensively. For a full list of these go [here](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Shinxgochi).
