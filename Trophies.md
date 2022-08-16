@@ -13,4 +13,4 @@ You may not know the name of the trophy but remember the icon. You can use the `
 
 # Daily Trophies
 
-Apart from being able to buy food for your [shinx](https://github.com/Glazelf/NinigiBot/wiki/Shinxgochi), you can also buy trophies that rotate daily. Be sure to check them out everyday!
+Apart from being able to buy food for your [Shinx](https://github.com/Glazelf/NinigiBot/wiki/Shinxgochi), you can also buy trophies that rotate daily. Be sure to check them out everyday!
