@@ -10,5 +10,6 @@
   * [Mod](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Mod)
 * [Features](https://github.com/Glazelf/NinigiBot/wiki/Features)
 * [Virtual Simulation](https://github.com/Glazelf/NinigiBot/wiki/Virtual-Simulation)
-  * [Shinxgochi](https://github.com/Glazelf/NinigiBot/wiki/Shinxgochi)
+  * [Money System](https://github.com/Glazelf/NinigiBot/wiki/Money-System)
   * [Trophy System](https://github.com/Glazelf/NinigiBot/wiki/Trophy-System)
+  * [Shinxgochi](https://github.com/Glazelf/NinigiBot/wiki/Shinxgochi)
