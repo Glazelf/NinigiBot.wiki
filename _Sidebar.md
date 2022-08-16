@@ -11,4 +11,4 @@
 * [Features](https://github.com/Glazelf/NinigiBot/wiki/Features)
 * [Virtual Simulation](https://github.com/Glazelf/NinigiBot/wiki/Virtual-Simulation)
   * [Shinxgochi](https://github.com/Glazelf/NinigiBot/wiki/Shinxgochi)
-  * [Trophy System](https://github.com/Glazelf/NinigiBot/wiki/Trophies)
+  * [Trophy System](https://github.com/Glazelf/NinigiBot/wiki/Trophy-System)
