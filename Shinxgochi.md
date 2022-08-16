@@ -1,5 +1,7 @@
 This feature allows each user to have his own Shinx, working similarly to Digimon games with a more Pokemon like combat. The only requirement need to get Shinx is to use `/shinx` at any point. This Wiki explains everything needed to understand his behaviour.
 
+This section explains the overall underlying mechanics and it is not intended to cover all the available commands extensively. For a full list of these go [here](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Shinxgochi).
+
 # Taking care of Shinx
 Shinx is your new pet and as his owner you have to take care of him. You can check out his status at any time using `/shinx data`.  
 
@@ -46,7 +48,7 @@ When Shinx levels up, apart from boosting his chances of using better moves, he 
 # Other features
 ## Changing the trainers gender  
 
-By default, you will look like Dawn. However, you can change this at any time by using the command `/shinx gender`. That way you can look like Lucas too!
+By default, you will look like Dawn. However, you can change this at any time by using the command `/trainer swapgender`. That way you can look like Lucas too!
 
 <a href="url"><img src="https://i.imgur.com/UhE4es1.png" height="191" width="368" ></br></a>  
  
