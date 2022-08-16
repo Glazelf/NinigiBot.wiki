@@ -2,7 +2,7 @@ These commands are for raising your own Shinx, check the [Shinxmon page](https:/
 * `/battle`: Challenges the target to a battle.
 * `/trainer`: Checks your trainer stats.
   * `trainer card`: Check your money, food, trophies and trophy level.
-  * `swapgender`: Change the gender of your shinx trainer.
+  * `trainer swapgender`: Change the gender of your shinx trainer.
     * No gameplay is affected, only interactions with shinx that handle animations.
 * `/shinx`: Interacts with your Shinx!
   * `shinx data`: Displays your Shinx's summary.
