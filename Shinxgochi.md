@@ -21,7 +21,7 @@ Whenever you are bored, you can type `/shinx talk` in order to talk with Shinx. 
 <a href="url"><img src="https://i.imgur.com/bmnSTYY.png" height="252*2/3" width="184*2/3" ></br></a> 
 
 # Shiny Shinx
-Shinx can earn certain [trophies](https://github.com/Glazelf/NinigiBot/wiki/Trophy-System) by leveling up. One example of them is the **shiny charm**, which allows you to use `\shinx shiny`. That way you can swap the shininess of your shinx to your heart's content!
+Shinx can earn certain [trophies](https://github.com/Glazelf/NinigiBot/wiki/Trophy-System) by leveling up. One example of them is the **shiny charm**, which allows you to use `/shinx shiny`. That way you can swap the shininess of your shinx to your heart's content!
 
 <a href="url"><img src="https://imgur.com/khbaAix.png" height="192" width="255" ></br></a>  
 
