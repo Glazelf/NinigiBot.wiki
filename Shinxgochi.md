@@ -20,6 +20,16 @@ Whenever you are bored, you can type `/shinx talk` in order to talk with Shinx. 
 
 <a href="url"><img src="https://i.imgur.com/bmnSTYY.png" height="252" width="368" ></br></a> 
 
+# Shiny Shinx
+Shinx can earn certain [trophies](https://github.com/Glazelf/NinigiBot/wiki/Trophy-System) by leveling up. One example of them is the **shiny charm**, which allows you to use `\shinx shiny`. That way you can swap the shininess of your shinx to your heart's content!
+
+# Changing the trainers gender  
+
+By default, you will look like Dawn. However, you can change this at any time by using the command `/trainer swapsprite`. That way you can look like Lucas too!
+
+<a href="url"><img src="https://i.imgur.com/UhE4es1.png" height="191" width="368" ></br></a>  
+
+
 # The combat
 You can challenge someone to a battle by using `/battle`. If the opponent accepts, the battle will start. By doing so, both Shinxes will start an automatic turn based battle, in which damage works like Super Smash Bros series. 
 
@@ -48,11 +58,4 @@ The experience gained by Shinx works with the same formula as it did on the four
 
 When Shinx levels up, apart from boosting his chances of using better moves, he may get unique trophies for the trainer by this method.
 
-# Changing the trainers gender  
-
-By default, you will look like Dawn. However, you can change this at any time by using the command `/trainer swapsprite`. That way you can look like Lucas too!
-
-<a href="url"><img src="https://i.imgur.com/UhE4es1.png" height="191" width="368" ></br></a>  
-# Shiny Shinx
-Shinx can earn certain [trophies](https://github.com/Glazelf/NinigiBot/wiki/Trophy-System) by leveling up. One example of them is the **shiny charm**, which allows you to use `\shinx shiny`. That way you can swap the shininess of your shinx to your heart's content!
 
