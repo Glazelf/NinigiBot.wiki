@@ -8,6 +8,7 @@
   * [API](https://github.com/Glazelf/NinigiBot/wiki/Commands:-API)
   * [Other](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Other)
   * [Mod](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Mod)
+  * [Owner](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Owner)
 * [Features](https://github.com/Glazelf/NinigiBot/wiki/Features)
 * [Virtual Simulation](https://github.com/Glazelf/NinigiBot/wiki/Virtual-Simulation)
   * [Money System](https://github.com/Glazelf/NinigiBot/wiki/Money-System)
