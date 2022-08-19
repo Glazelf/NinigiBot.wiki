@@ -1,5 +1,5 @@
 
-This page contains all the virtual life simulation mechanics that Ninigi offers.
+This page contains all the virtual life simulation mechanics that Ninigi offers, also known as the Ninigi Virtual Simulation core or NVS.
 
 Mechanic | Description
 --- | ---
