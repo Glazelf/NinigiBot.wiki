@@ -10,7 +10,6 @@ These commands are for raising your own Shinx, check the [Shinxmon page](https:/
     * Until full or user food runs out.
   * `shinx changenick`: Changes Shinx's nickname.
   * `shinx play`: Take Shinx outside to play.
-  * `shinx tap`: Tap Shinx in the head.
   * `shinx park`: visit the National Park with Shinx.
   * `shinx release`: Releases and resets your Shinx
     * This command cannot be undone.
