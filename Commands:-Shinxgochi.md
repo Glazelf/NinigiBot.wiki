@@ -1,4 +1,4 @@
-These commands are for raising your own Shinx, check the [Shinxmon page](https://github.com/Glazelf/NinigiBot/wiki/Shinxmon) for more info.
+These commands are for raising your own Shinx, also known as the [Shinxgochi](https://github.com/Glazelf/NinigiBot/wiki/Shinxgochi) feature.
 * `/battle`: Challenges the target to a battle.
 * `/buyfood`: Buys the requested amount of food in exchange of money.
 * `/trainer`: Checks your trainer stats.
