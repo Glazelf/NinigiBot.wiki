@@ -11,3 +11,4 @@ Category | Description
 [API](https://github.com/Glazelf/NinigiBot/wiki/Commands:-API)            | Commands using outside APIs!
 [Other](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Other)        | Other commands!
 [Mod](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Mod)            | Commands for moderators!
+[Owner](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Owner)            | Commands for owners!
