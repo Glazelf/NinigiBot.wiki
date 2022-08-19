@@ -1,5 +1,6 @@
 These commands are for raising your own Shinx, check the [Shinxmon page](https://github.com/Glazelf/NinigiBot/wiki/Shinxmon) for more info.
 * `/battle`: Challenges the target to a battle.
+* `/buyfood`: Buys the requested amount of food in exchange of money.
 * `/trainer`: Checks your trainer stats.
   * `trainer info`: Check your money, food, trophies and trophy level.
   * `trainer swapsprite`: Swap your trainer sprite between Dawn and Lucas.
