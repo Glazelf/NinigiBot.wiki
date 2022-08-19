@@ -42,17 +42,17 @@ This strange and random phenomenon occurs when the friendship between a Shinx an
 
 This on stats means a greater chance of deathblow, added to the other buffs Shinx has at that moment. Geass mode can be activated multiple times on battle.
 
-## Leveling up 
+## After the battle
 
 The experience gained by Shinx works with the same formula as it did on the fourth generation of Pokemon games. However, here when losing a battle, instead of gaining no experience at all, you gain the half of it.
 
 When Shinx levels up, apart from boosting his chances of using better moves, he may get unique trophies for the trainer by this method.
 
-# Other features
-## Changing the trainers gender  
+# Changing the trainers gender  
 
 By default, you will look like Dawn. However, you can change this at any time by using the command `/trainer swapsprite`. That way you can look like Lucas too!
 
 <a href="url"><img src="https://i.imgur.com/UhE4es1.png" height="191" width="368" ></br></a>  
- 
+# Shiny Shinx
+Shinx can earn certain [trophies](https://github.com/Glazelf/NinigiBot/wiki/Trophy-System) by leveling up. One example of them is the **shiny charm**, which allows you to use `\shinx shiny`. That way you can swap the shininess of your shinx to your heart's content!
 
