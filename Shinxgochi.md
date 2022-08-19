@@ -11,12 +11,12 @@ Shinx is your new pet and as his owner you have to take care of him. You can che
 <a href="url"><img src="https://imgur.com/Xuk6zUn.png" height="252" width="480" ></br></a>
 
 1. Nickname: You can change it as you wish using `/shinx nick` and change it to a nickname with a limit of 10 characters.
-2. Shinx level: The higher it is, the better he will perform on battles. It increases by interacting with shinx, specifically with commands `battle`, `tap`, `play`, `park` and `feed`. You can see the amount of experience needed to level up in the bottom. 
+2. Shinx level: The higher it is, the better he will perform on battles. It increases by interacting with shinx, specifically with commands `battle`, `play`, `talk` and `feed`. You can see the amount of experience needed to level up in the bottom. 
 3. The name of the discord user owner. 
 4. The time you met Shinx.
-5. Belly: The less, the more hungry Shinx is. You can increase it using `/shinx feed`. Make sure you have bought food! You can buy food with money by using the command `/shop buyfood`.
+5. Belly: The less, the more hungry Shinx is. You can increase it using `/shinx feed`. Make sure you have bought food! You can buy food with money by using the command `/buyfood`.
 ### Talking with Shinx
-Whenever you are bored, you can type `/shinx park` in order to talk with Shinx. Who knows what will he say? 
+Whenever you are bored, you can type `/shinx talk` in order to talk with Shinx. Who knows what will he say? 
 
 <a href="url"><img src="https://i.imgur.com/bmnSTYY.png" height="252" width="368" ></br></a> 
 
@@ -51,7 +51,7 @@ When Shinx levels up, apart from boosting his chances of using better moves, he 
 # Other features
 ## Changing the trainers gender  
 
-By default, you will look like Dawn. However, you can change this at any time by using the command `/trainer swapgender`. That way you can look like Lucas too!
+By default, you will look like Dawn. However, you can change this at any time by using the command `/trainer swapsprite`. That way you can look like Lucas too!
 
 <a href="url"><img src="https://i.imgur.com/UhE4es1.png" height="191" width="368" ></br></a>  
  
