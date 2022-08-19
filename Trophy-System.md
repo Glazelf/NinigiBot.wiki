@@ -3,7 +3,7 @@
 
 This feature allows to each Discord user to have a collection of trophies. There are two types of them:
 * **Event Trophies:** awards that are given to the user when certain events happen as a reward. These are hardcoded and can't be customized.
-* **Shop Trophies:** these ones are available at the shop, which is explained later in this page. The owner of the server can add them and remove them freely using the `\manager` command (More info [here](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Owner)).
+* **Shop Trophies:** these ones are available at the shop, which is explained later in this page. The owner of the server can add them and remove them freely using the [`\manager`](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Owner) command.
 
 No matter which type, trophies have two components:
 * **Name, Icon and description:** represent the trophy overall.
