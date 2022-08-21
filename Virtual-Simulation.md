@@ -1,5 +1,6 @@
 
-This page contains all the virtual life simulation mechanics that Ninigi offers, also known as the Ninigi Virtual Simulation core or NVS.
+This page contains all the virtual life simulation mechanics that Ninigi offers, also known as the Ninigi Virtual Simulation core or NVS.  
+**Note that stuff on this page is documenting changes in [#325](https://github.com/Glazelf/NinigiBot/pull/325) which has not been merged to release yet.**
 
 Mechanic | Description
 --- | ---
