@@ -1,6 +1,11 @@
 These commands are for raising your own Shinx, also known as the [Shinxgochi](https://github.com/Glazelf/NinigiBot/wiki/Shinxgochi) feature.
 * `/battle`: Challenges the target to a battle.
 * `/buyfood`: Buys the requested amount of food in exchange of money.
+* `/autofeed`: Automatize the feeding process of Shinx. There are three modes available:
+  * **No auto mode**: by default, Shinx won't eat automatically.
+  * **Feed automatically**: shinx will eat from the food that the user has already purchased if any.
+  * **Feed automatically, buy more food if needed**: shinx will eat from the food that the user has already purchased if any, buying more with the user's money if it continues to be hungry.
+
 * `/trainer`: Checks your trainer stats.
   * `trainer info`: Check your money, food, trophies and trophy level.
   * `trainer swapsprite`: Swap your trainer sprite between Dawn and Lucas.
