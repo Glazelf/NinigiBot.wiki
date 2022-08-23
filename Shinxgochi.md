@@ -14,7 +14,14 @@ Shinx is your new pet and as his owner you have to take care of him. You can che
 2. Shinx level: The higher it is, the better he will perform on battles. It increases by interacting with shinx, specifically with commands `battle`, `play`, `talk` and `feed`. You can see the amount of experience needed to level up in the bottom. 
 3. The name of the discord user owner. 
 4. The time you met Shinx.
-5. Belly: The less, the more hungry Shinx is. You can increase it using `/shinx feed`. Make sure you have bought food! You can buy food with money by using the command `/buyfood`. You can also use [`/autofeed`](https://github.com/Glazelf/NinigiBot/wiki/Commands:-Shinxgochi) command so that Shinx automatically eats when hungry! That way you don't have to worry about buying food or feeding Shinx. 
+5. Belly: The less, the more hungry Shinx is. You can increase it using `/shinx feed`. Make sure you have bought food! You can buy food with money by using the command `/buyfood`. 
+
+You can also use `/autofeed` command so that Shinx automatically eats when hungry! That way you don't have to worry about buying food or feeding Shinx. There are three modes available:
+  * **No auto mode**: by default, Shinx won't eat automatically.
+  * **Feed automatically**: shinx will eat from the food that the user has already purchased if any.
+  * **Feed automatically, buy more food if needed**: shinx will eat from the food that the user has already purchased if any, buying more with the user's money if it continues to be hungry.
+
+
 
 # Talking with Shinx
 Whenever you are bored, you can type `/shinx talk` in order to talk with Shinx. Who knows what will he say? 
