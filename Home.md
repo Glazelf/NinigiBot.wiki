@@ -3,6 +3,6 @@ Welcome to the NinigiBot wiki!
 This will one day be a fullfledged wiki, we're getting there.  
 Note that the (extensiveness of the) command list on this wiki might be deprecated in favour of the in-app Slash Command UI.
 
-[Ninigi invite](https://discordapp.com/oauth2/authorize?client_id=592760951103684618&scope=bot&permissions=8)
+[Ninigi invite]("https://discordapp.com/oauth2/authorize?client_id=592760951103684618&permissions=8&scope=bot%20applications.commands)
 
 Use the sidebar on the right to go to a page with the information you seek.
